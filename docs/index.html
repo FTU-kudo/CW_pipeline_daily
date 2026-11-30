@@ -208,6 +208,7 @@ import { VIEW_SLUGS, urlForView, viewFromSearch } from './assets/navigation.mjs'
 import { finiteMetric as kpiValue, metricNumber, metricPercent as kpiPct, safeRatioPercent as kpiShare, safeDivide } from './assets/kpi-metrics.mjs';
 import { sortBoardRows } from './assets/board-sort.mjs';
 import { activeValuationAdvancedCount, activeValuationFilterCount, filterValuationRows, valuationRangeFilters } from './assets/valuation-filter.mjs';
+import { indexScoringRows, mergeValuationScores, sortValuationRowsByScore } from './assets/valuation-score.mjs';
 
 const DETAILS_URL = 'data/yuanta_details.json';
 const SNAPSHOT_URL = 'data/yuanta_snapshot.json';
@@ -966,21 +967,29 @@ function emptyNotice(what) {
 }
 
 // ── Định giá: Black–Scholes + IV, từ điều khoản Vietstock ──
-const valuationTableState = {query: '', filters: {}, filtersExpanded: false, page: 0, size: 25, sort: 'ivResidualPct', dir: 'asc'};
+const valuationTableState = {query: '', filters: {}, filtersExpanded: false, page: 0, size: 25, sort: 'score', dir: 'desc'};
 let valuationRowsCache = [];
 const valuationColumns = [
-  ['ticker','Mã'], ['underlying','Cơ sở'], ['iv','IV'], ['ivGroupMedian','IV nhóm'],
+  ['ticker','Mã'], ['score','Điểm tổng'], ['underlying','Cơ sở'], ['iv','IV'], ['ivGroupMedian','IV nhóm'],
   ['ivResidualPct','Chênh lệch IV'], ['ivMinusHv','IV − HV'], ['delta','Delta'],
   ['moneyness','ITM/OTM'], ['strike','Strike'], ['underlyingPrice','S'],
   ['underlyingSource','Nguồn S'], ['cwPrice','Giá CW'], ['daysToMaturity','Đáo hạn (ngày)'], ['premiumPct','Premium'],
 ];
 const valCell = (r, key) => ({
-  ticker: r.ticker, underlying: r.underlying, iv: r.iv, ivGroupMedian: r.ivGroupMedian,
+  ticker: r.ticker, score: r.score, underlying: r.underlying, iv: r.iv, ivGroupMedian: r.ivGroupMedian,
   ivResidualPct: r.ivResidualPct, ivMinusHv: r.ivMinusHv, delta: r.delta,
   moneyness: r.moneyness, strike: r.strike, underlyingPrice: r.underlyingPrice,
   underlyingSource: r.underlyingSource, cwPrice: r.cwPrice,
   daysToMaturity: r.daysToMaturity, premiumPct: r.premiumPct,
 }[key]);
+function valuationScoreCell(score){
+  if (score === null || score === undefined || !Number.isFinite(Number(score))) {
+    return `<td class="num"><span class="na" title="${bi('Mã chưa có điểm trong dữ liệu chấm hiện tại','No score is available for this warrant in the current scoring data')}">—</span></td>`;
+  }
+  const value = Number(score);
+  const tone = value >= 80 ? 'strong' : value >= 60 ? 'mid' : 'weak';
+  return `<td class="num score-column"><span class="score-badge ${tone}" title="${bi('Điểm CW tương đối trong vũ trụ hiện tại, không phải xác suất sinh lời hay khuyến nghị','Relative CW score in the current universe; not a probability of profit or a recommendation')}">${num(value,1)}</span></td>`;
+}
 function valuationRow(r){
   const residual = Number(r.ivResidualPct);
   const ivhv = Number(r.ivMinusHv);
@@ -992,6 +1001,7 @@ function valuationRow(r){
   const days = Number(r.daysToMaturity);
   return `<tr>
     <td class="ticker-cell"><button class="ticker-btn" type="button" data-ticker="${escAttr(r.ticker)}">${esc(r.ticker)}</button></td>
+    ${valuationScoreCell(r.score)}
     <td><span class="underlying-pill">${esc(r.underlying || '—')}</span></td>
     <td class="num">${fmtPct(r.iv,1)}</td><td class="num">${fmtPct(r.ivGroupMedian,1)}</td>
     <td class="num"><span class="value-signal ${residual < 0 ? 'positive' : residual > 0 ? 'negative' : ''}">${fmtPct(r.ivResidualPct,1)}</span></td>
@@ -1031,25 +1041,61 @@ function valuationFilterChips(state){
     const value = min !== null && max !== null ? `${display(min)}–${display(max)}${unit}` : min !== null ? `≥ ${display(min)}${unit}` : `≤ ${display(max)}${unit}`;
     active.push([key,`${bi(label,english[key] || label)}: ${value}`]);
   }
-  if (!active.length) return '';
-  return `<div class="valuation-active-chips" aria-label="${bi('Điều kiện đang lọc','Active filters')}">${active.map(([key,label]) => `<span class="valuation-chip"><span class="valuation-chip-label">${esc(label)}</span><button type="button" data-val-chip-clear="${key}" aria-label="${bi('Xóa điều kiện','Remove filter')}: ${escAttr(label)}">×</button></span>`).join('')}<button type="button" class="valuation-clear-all" data-val-filter-reset>${bi('Xóa tất cả','Clear all')}</button></div>`;
+  return `<div id="valuation-active-chips" class="valuation-active-chips" aria-label="${bi('Điều kiện đang lọc','Active filters')}"${active.length ? '' : ' hidden'}>${active.map(([key,label]) => `<span class="valuation-chip"><span class="valuation-chip-label">${esc(label)}</span><button type="button" data-val-chip-clear="${key}" aria-label="${bi('Xóa điều kiện','Remove filter')}: ${escAttr(label)}">×</button></span>`).join('')}${active.length ? `<button type="button" class="valuation-clear-all" data-val-filter-reset>${bi('Xóa tất cả','Clear all')}</button>` : ''}</div>`;
+}
+function valuationTableView(){
+  const state = valuationTableState;
+  const filtered = filterValuationRows(valuationRowsCache, state.query, state.filters);
+  if (state.sort === 'score') {
+    filtered.splice(0, filtered.length, ...sortValuationRowsByScore(filtered, state.dir));
+  } else {
+    filtered.sort((a,b) => {
+      const av=valCell(a,state.sort), bv=valCell(b,state.sort);
+      // Missing values stay at the end in either direction; they are not zero values.
+      if (av == null && bv != null) return 1;
+      if (bv == null && av != null) return -1;
+      if (av == null && bv == null) return 0;
+      const an=Number(av), bn=Number(bv);
+      const cmp = Number.isFinite(an) && Number.isFinite(bn)
+        ? an-bn : String(av).localeCompare(String(bv));
+      return cmp * (state.dir === 'asc' ? 1 : -1);
+    });
+  }
+  const pages = Math.max(1,Math.ceil(filtered.length/state.size));
+  state.page = Math.min(state.page,pages-1);
+  const start=state.page*state.size;
+  return {filtered,pages,start,pageRows:filtered.slice(start,start+state.size)};
+}
+function valuationPaginationHtml(filtered,pages,start){
+  const state = valuationTableState;
+  return `<div id="valuation-pagination" class="quant-pagination"><span>${filtered.length ? `${num(start+1)}–${num(Math.min(start+state.size,filtered.length))} / ${num(filtered.length)}` : '0'}</span><div><button type="button" data-val-page="prev" ${state.page===0?'disabled':''}>${bi('Trước','Previous')}</button><span>${state.page+1} / ${pages}</span><button type="button" data-val-page="next" ${state.page>=pages-1?'disabled':''}>${bi('Sau','Next')}</button></div></div>`;
+}
+function updateValuationTableResults(){
+  const host = document.querySelector('#valuation-table');
+  if (!host) return;
+  const state = valuationTableState;
+  const {filtered,pages,start,pageRows} = valuationTableView();
+  const result = host.querySelector('#valuation-result-number');
+  if (result) result.textContent = num(filtered.length);
+  const body = host.querySelector('#valuation-table-body');
+  if (body) body.innerHTML = pageRows.map(valuationRow).join('') || `<tr><td colspan="15" class="empty-cell">${bi('Không tìm thấy mã phù hợp.','No matching warrants.')}</td></tr>`;
+  const pagination = host.querySelector('#valuation-pagination');
+  if (pagination) pagination.outerHTML = valuationPaginationHtml(filtered,pages,start);
+  const reset = host.querySelector('#valuation-reset-button');
+  if (reset) reset.disabled = !state.query.trim() && activeValuationFilterCount(state.filters) === 0;
+  const clearSearch = host.querySelector('[data-val-query-clear]');
+  if (clearSearch) clearSearch.hidden = !state.query;
+  const count = host.querySelector('#valuation-advanced-count');
+  if (count) count.textContent = String(activeValuationAdvancedCount(state.filters));
+  const chips = host.querySelector('#valuation-active-chips');
+  if (chips) chips.outerHTML = valuationFilterChips(state);
 }
 function renderValuationTable(rows){
   const host = document.querySelector('#valuation-table');
   if (!host) return;
   valuationRowsCache = rows || [];
   const state = valuationTableState;
-  let filtered = filterValuationRows(valuationRowsCache, state.query, state.filters);
-  filtered.sort((a,b) => {
-    const av=valCell(a,state.sort), bv=valCell(b,state.sort);
-    const an=Number(av), bn=Number(bv);
-    const cmp = av == null ? (bv == null ? 0 : 1) : bv == null ? -1
-      : Number.isFinite(an) && Number.isFinite(bn) ? an-bn : String(av).localeCompare(String(bv));
-    return cmp * (state.dir === 'asc' ? 1 : -1);
-  });
-  const pages = Math.max(1,Math.ceil(filtered.length/state.size));
-  state.page = Math.min(state.page,pages-1);
-  const start=state.page*state.size, pageRows=filtered.slice(start,start+state.size);
+  const {filtered,pages,start,pageRows} = valuationTableView();
   const underlyings = [...new Set(valuationRowsCache.map(row => row.underlying).filter(Boolean))].sort((a,b) => a.localeCompare(b));
   const activeFilters = activeValuationFilterCount(state.filters);
   const hasActiveFilters = Boolean(state.query.trim()) || activeFilters > 0;
@@ -1058,11 +1104,11 @@ function renderValuationTable(rows){
   const moneynessButtons = [['','Tất cả','All'],['ITM','ITM','ITM'],['ATM','ATM','ATM'],['OTM','OTM','OTM']].map(([value,vi,en]) => `<button type="button" data-val-moneyness="${value}" class="valuation-segment${(state.filters.moneyness || '') === value ? ' active' : ''}" aria-pressed="${(state.filters.moneyness || '') === value}">${bi(vi,en)}</button>`).join('');
   host.innerHTML = `<div class="valuation-unified-toolbar"><div class="valuation-toolbar-controls"><div class="quant-search" role="search"><span aria-hidden="true">⌕</span><input id="valuation-search" type="search" value="${escAttr(state.query)}" placeholder="${bi('Tìm mã CW hoặc cơ sở…','Search warrant or underlying…')}" aria-label="${bi('Tìm mã CW hoặc cơ sở','Search warrant or underlying')}"><button type="button" class="valuation-search-clear" data-val-query-clear aria-label="${bi('Xóa tìm kiếm','Clear search')}"${state.query ? '' : ' hidden'}>×</button></div>
     <label class="valuation-underlying-control"><span class="sr-only">${bi('Cổ phiếu cơ sở','Underlying')}</span><select data-val-filter="underlying" aria-label="${bi('Cổ phiếu cơ sở','Underlying')}">${underlyingOptions}</select></label><div class="valuation-segments" role="group" aria-label="${bi('Trạng thái tiền','Moneyness')}">${moneynessButtons}</div>
-    <button type="button" class="valuation-advanced-toggle${state.filtersExpanded ? ' expanded' : ''}" data-val-advanced-toggle aria-expanded="${state.filtersExpanded}">${bi('Bộ lọc nâng cao','Advanced filters')} <span class="advanced-count">${advancedCount}</span><span aria-hidden="true">${state.filtersExpanded ? '▴' : '▾'}</span></button></div>
-    <div class="valuation-toolbar-actions"><span class="quant-result-count" role="status" aria-live="polite"><b>${num(filtered.length)}</b> ${bi('mã phù hợp','matching warrants')}</span><button type="button" class="valuation-filter-clear" data-val-filter-reset${hasActiveFilters ? '' : ' disabled'}>${bi('Đặt lại','Reset')}</button></div></div>
+    <button type="button" class="valuation-advanced-toggle${state.filtersExpanded ? ' expanded' : ''}" data-val-advanced-toggle aria-expanded="${state.filtersExpanded}">${bi('Bộ lọc nâng cao','Advanced filters')} <span id="valuation-advanced-count" class="advanced-count">${advancedCount}</span><span aria-hidden="true">${state.filtersExpanded ? '▴' : '▾'}</span></button></div>
+    <div class="valuation-toolbar-actions"><span class="quant-result-count" role="status" aria-live="polite"><b id="valuation-result-number">${num(filtered.length)}</b> ${bi('mã phù hợp','matching warrants')}</span><button type="button" id="valuation-reset-button" class="valuation-filter-clear" data-val-filter-reset${hasActiveFilters ? '' : ' disabled'}>${bi('Đặt lại','Reset')}</button></div></div>
     ${valuationFilterChips(state)}${valuationFilterPanel(state)}
-    <div class="table-wrap quant-table-wrap"><table class="quant-table"><thead><tr>${valuationColumns.map(([key,label]) => `<th class="${['ticker','underlying','moneyness','underlyingSource'].includes(key)?'text-head':'num'}"><button type="button" data-val-sort="${key}" class="sort-head">${esc(tx(label))}<span>${state.sort===key?(state.dir==='asc'?' ↑':' ↓'):'↕'}</span></button></th>`).join('')}</tr></thead><tbody>${pageRows.map(valuationRow).join('') || `<tr><td colspan="14" class="empty-cell">${bi('Không tìm thấy mã phù hợp.','No matching warrants.')}</td></tr>`}</tbody></table></div>
-    <div class="quant-pagination"><span>${filtered.length ? `${num(start+1)}–${num(Math.min(start+state.size,filtered.length))} / ${num(filtered.length)}` : '0'}</span><div><button type="button" data-val-page="prev" ${state.page===0?'disabled':''}>${bi('Trước','Previous')}</button><span>${state.page+1} / ${pages}</span><button type="button" data-val-page="next" ${state.page>=pages-1?'disabled':''}>${bi('Sau','Next')}</button></div></div>`;
+    <div class="table-wrap quant-table-wrap"><table class="quant-table"><thead><tr>${valuationColumns.map(([key,label]) => `<th class="${['ticker','underlying','moneyness','underlyingSource'].includes(key)?'text-head':'num'}"><button type="button" data-val-sort="${key}" class="sort-head">${key === 'score' ? bi('Điểm tổng','Total score') : esc(tx(label))}<span>${state.sort===key?(state.dir==='asc'?' ↑':' ↓'):'↕'}</span></button></th>`).join('')}</tr></thead><tbody id="valuation-table-body">${pageRows.map(valuationRow).join('') || `<tr><td colspan="15" class="empty-cell">${bi('Không tìm thấy mã phù hợp.','No matching warrants.')}</td></tr>`}</tbody></table></div>
+    ${valuationPaginationHtml(filtered,pages,start)}`;
 }
 
 function renderValuation() {
@@ -1092,8 +1138,10 @@ function renderValuation() {
       <section class="iv-callout"><div class="callout-title"><span class="info-icon">i</span><h3>IV − HV</h3></div><p>${bi('Chênh lệch giữa biến động hàm ý của CW và biến động lịch sử của cổ phiếu cơ sở, tính theo điểm phần trăm. Mô tả mức bù rủi ro thị trường đang định giá; không phải tín hiệu giao dịch.','The difference between warrant implied volatility and underlying historical volatility, in percentage points. It describes the market-priced risk premium; it is not a trading signal.')}</p><div class="metric-badges"><span><small>${bi('Trung vị','Median')}</small><b class="${ivhv.medianIvMinusHv>=0?'negative':'positive'}">${ivhv.medianIvMinusHv>0?'+':''}${num(ivhv.medianIvMinusHv,1)} ${bi('điểm','pts')}</b></span><span><small>p25–p75</small><b>${num(ivhv.p25,1)} – ${num(ivhv.p75,1)}</b></span><span><small>${bi('Mẫu','Sample')}</small><b>${num(ivhv.count,0)} ${bi('mã','CW')}</b></span></div></section></div>
     </details>
     <div class="valuation-summary"><span>IV ${bi('trung vị','median')} <b>${fmtPct(sum.medianIv,1)}</b></span><span>ITM <b>${num((sum.moneyness||{}).ITM,0)}</b></span><span>ATM <b>${num((sum.moneyness||{}).ATM,0)}</b></span><span>OTM <b>${num((sum.moneyness||{}).OTM,0)}</b></span><span>Δ ${bi('trung vị','median')} <b>${num(sum.medianDelta,3)}</b></span></div>
-    <div class="quant-section-head"><div><h2>${bi('Mã rẻ nhất so với nhóm cùng cơ sở','Lowest implied volatility vs. underlying peers')}</h2><p class="caption">${bi('Chênh lệch IV âm = IV thấp hơn trung vị nhóm cùng cổ phiếu cơ sở. Chọn tiêu đề để sắp xếp; bấm mã để mở chi tiết.','Negative IV residual = below the same-underlying peer median. Select a heading to sort; click a ticker for details.')}</p></div></div><div id="valuation-table"></div>`;
-  renderValuationTable(rows);
+    <div class="quant-section-head"><div><h2>${bi('Kết quả định giá và điểm tổng hợp','Valuation results and composite score')}</h2><p class="caption">${bi('Điểm CW lấy từ bộ chấm điểm hiện có, mặc định xếp giảm dần; điểm tương đối trong vũ trụ hiện tại, không phải khuyến nghị. Trọng số cấu hình tại cwintel/yuanta_scoring.py và được công bố trong dữ liệu phân tích. Chênh lệch IV âm = IV thấp hơn trung vị nhóm cùng cổ phiếu cơ sở. Chọn tiêu đề để sắp xếp; bấm mã để mở chi tiết.','CW Score reuses the existing scorer and defaults to descending order. It is relative to the current universe, not a recommendation. Weights are configured in cwintel/yuanta_scoring.py and published with analytics. Negative IV residual means IV is below the same-underlying peer median. Select a heading to sort; click a ticker for details.')}</p></div></div><div id="valuation-table"></div>`;
+  // Reuse the published scoring output; the valuation view must not calculate a second, divergent score.
+  const scoreIndex = indexScoringRows(analytics?.scoring?.ranking || []);
+  renderValuationTable(mergeValuationScores(rows, scoreIndex));
 }
 
 // ── Xếp hạng: điểm 0–100 từ các trục ĐO ĐƯỢC, kèm lý do không có Black–Scholes ──
@@ -1800,10 +1848,7 @@ function applyValuationFilterInput(event){
   if (target.id !== 'valuation-search' && !target.matches('[data-val-filter]')) return;
   const isSelect = target.matches('select[data-val-filter]');
   if (isSelect ? event.type !== 'change' : event.type !== 'input') return;
-  const activeId = target.id || `${target.dataset.valFilter}-${target.dataset.valBound || 'select'}`;
-  const start = typeof target.selectionStart === 'number' ? target.selectionStart : null;
   valuationTableState.query = document.querySelector('#valuation-search')?.value || '';
-  valuationTableState.filtersExpanded = document.querySelector('.valuation-filters')?.open ?? valuationTableState.filtersExpanded;
   const filters = {};
   document.querySelectorAll('[data-val-filter]').forEach(input => {
     const key = input.dataset.valFilter;
@@ -1814,10 +1859,9 @@ function applyValuationFilterInput(event){
   });
   valuationTableState.filters = filters;
   valuationTableState.page = 0;
-  renderValuationTable(valuationRowsCache);
-  const next = target.id ? document.getElementById(activeId) : document.querySelector(`[data-val-filter="${target.dataset.valFilter}"]${target.dataset.valBound ? `[data-val-bound="${target.dataset.valBound}"]` : ''}`);
-  next?.focus();
-  if (start !== null) next?.setSelectionRange(start, start);
+  // Keep the live form nodes intact while updating counts/chips/table. Rebuilding host.innerHTML
+  // on every keystroke resets the caret in number inputs (which do not support setSelectionRange).
+  updateValuationTableResults();
 }
 document.addEventListener('input', applyValuationFilterInput);
 document.addEventListener('change', applyValuationFilterInput);
