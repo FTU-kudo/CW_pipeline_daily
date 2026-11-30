@@ -25,7 +25,9 @@ export function activeValuationFilterCount(filters = {}) {
 export function filterValuationRows(rows, query = '', filters = {}) {
   const needle = String(query).trim().toLocaleLowerCase();
   return (rows || []).filter(row => {
-    if (needle && !Object.values(row).some(value => String(value ?? '').toLocaleLowerCase().includes(needle))) return false;
+    // Scoring metadata is for ordering/display, not part of the user's valuation-data search.
+    if (needle && !Object.entries(row).some(([key, value]) => !['score', '_scoreRank'].includes(key)
+      && String(value ?? '').toLocaleLowerCase().includes(needle))) return false;
     if (filters.underlying && String(row.underlying ?? '') !== filters.underlying) return false;
     if (filters.moneyness && String(row.moneyness ?? '—') !== filters.moneyness) return false;
     for (const [key] of valuationRangeFilters) {

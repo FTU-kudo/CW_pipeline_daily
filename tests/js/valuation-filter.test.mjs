@@ -26,6 +26,12 @@ test('valuation search checks warrant data and filters are inclusive at their bo
   assert.deepEqual(filterValuationRows(rows, '', {daysToMaturity: {max: '20'}}).map(row => row.ticker), ['CACB2603']);
 });
 
+test('search ignores the joined composite score metadata', () => {
+  const scored = {...rows[0], score: 9999, _scoreRank: 8888};
+  assert.deepEqual(filterValuationRows([scored], '9999').map(row => row.ticker), []);
+  assert.deepEqual(filterValuationRows([scored], '8888').map(row => row.ticker), []);
+});
+
 test('active count counts each selected metric once regardless of bound count', () => {
   const filters = {underlying: 'ACB', moneyness: 'OTM', iv: {min: '20', max: '40'}, premiumPct: {max: '10'}};
   assert.equal(activeValuationFilterCount(filters), 4);
