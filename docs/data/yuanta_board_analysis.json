@@ -5,7 +5,7 @@
     "name": "Yuanta YS Radar — price board",
     "endpoint": "https://ysradar.yuanta.com.vn/api/v3/market_data/price_board/stock/list_stock_info?stock_type=EW",
     "stockType": "EW",
-    "fetchedAt": "2026-11-30T07:42:08+00:00",
+    "fetchedAt": "2026-11-30T09:00:50+00:00",
     "rowsInSnapshot": 482
   },
   "units": {
@@ -24,22 +24,22 @@
   ],
   "summary": {
     "rows": 482,
-    "traded": 421,
-    "untraded": 61,
-    "tradedSharePct": 87.34,
+    "traded": 425,
+    "untraded": 57,
+    "tradedSharePct": 88.17,
     "underlyings": 20,
-    "totalVolume": 59312700.0,
-    "totalValueVND": 26301487488.0,
-    "medianValueVND": 9480000.0,
-    "p90ValueVND": 163364894.0,
-    "top10ValueSharePct": 29.13,
-    "gainers": 143,
-    "losers": 203,
-    "unchanged": 75,
+    "totalVolume": 62342800.0,
+    "totalValueVND": 27256234844.0,
+    "medianValueVND": 9668896.0,
+    "p90ValueVND": 174629874.0,
+    "top10ValueSharePct": 28.57,
+    "gainers": 139,
+    "losers": 212,
+    "unchanged": 74,
     "medianChangePct": 0.0,
-    "medianLastPriceVND": 410.0,
+    "medianLastPriceVND": 420.0,
     "medianSpreadAbsVND": 10.0,
-    "medianSpreadPct": 3.33,
+    "medianSpreadPct": 3.51,
     "medianSpreadTicks": 1.0,
     "rowsWithDepth": 464
   },
@@ -86,6 +86,16 @@
         "SpreadPct": 100.0
       },
       {
+        "StockCode": "CVNM2601",
+        "Underlying": "VNM",
+        "LastPrice": 50.0,
+        "RefP": 30.0,
+        "PriceChangePct": 66.67,
+        "TradingValueVND": 23376028.0,
+        "TotalVol": 505100.0,
+        "SpreadPct": 22.22
+      },
+      {
         "StockCode": "CVNM2613",
         "Underlying": "VNM",
         "LastPrice": 650.0,
@@ -108,42 +118,32 @@
       {
         "StockCode": "CVNM2621",
         "Underlying": "VNM",
-        "LastPrice": 570.0,
+        "LastPrice": 560.0,
         "RefP": 380.0,
-        "PriceChangePct": 50.0,
-        "TradingValueVND": 37931850.0,
-        "TotalVol": 71100.0,
-        "SpreadPct": 1.77
+        "PriceChangePct": 47.37,
+        "TradingValueVND": 37988048.0,
+        "TotalVol": 71200.0,
+        "SpreadPct": 23.53
       },
       {
-        "StockCode": "CVNM2620",
+        "StockCode": "CVNM2605",
         "Underlying": "VNM",
-        "LastPrice": 30.0,
-        "RefP": 20.0,
-        "PriceChangePct": 50.0,
-        "TradingValueVND": 9711980.0,
-        "TotalVol": 494500.0,
-        "SpreadPct": 40.0
+        "LastPrice": 230.0,
+        "RefP": 170.0,
+        "PriceChangePct": 35.29,
+        "TradingValueVND": 178615555.0,
+        "TotalVol": 806500.0,
+        "SpreadPct": 4.26
       },
       {
-        "StockCode": "CHPG2605",
-        "Underlying": "HPG",
-        "LastPrice": 30.0,
-        "RefP": 20.0,
-        "PriceChangePct": 50.0,
-        "TradingValueVND": 3000.0,
-        "TotalVol": 100.0,
-        "SpreadPct": 40.0
-      },
-      {
-        "StockCode": "CFPT2622",
-        "Underlying": "FPT",
-        "LastPrice": 170.0,
-        "RefP": 120.0,
-        "PriceChangePct": 41.67,
-        "TradingValueVND": 33480477.0,
-        "TotalVol": 221300.0,
-        "SpreadPct": 8.7
+        "StockCode": "CMBB2523",
+        "Underlying": "MBB",
+        "LastPrice": 80.0,
+        "RefP": 60.0,
+        "PriceChangePct": 33.33,
+        "TradingValueVND": 41712000.0,
+        "TotalVol": 521400.0,
+        "SpreadPct": 11.76
       }
     ],
     "losers": [
@@ -163,8 +163,8 @@
         "LastPrice": 20.0,
         "RefP": 190.0,
         "PriceChangePct": -89.47,
-        "TradingValueVND": 6195132.0,
-        "TotalVol": 44400.0,
+        "TradingValueVND": 6197070.0,
+        "TotalVol": 44500.0,
         "SpreadPct": 146.67
       },
       {
@@ -178,14 +178,24 @@
         "SpreadPct": 152.0
       },
       {
-        "StockCode": "CHDB2605",
-        "Underlying": "HDB",
-        "LastPrice": 110.0,
-        "RefP": 690.0,
-        "PriceChangePct": -84.06,
-        "TradingValueVND": 2248992.0,
-        "TotalVol": 3600.0,
-        "SpreadPct": 131.58
+        "StockCode": "CHPG2610",
+        "Underlying": "HPG",
+        "LastPrice": 10.0,
+        "RefP": 40.0,
+        "PriceChangePct": -75.0,
+        "TradingValueVND": 516964.0,
+        "TotalVol": 25900.0,
+        "SpreadPct": 100.0
+      },
+      {
+        "StockCode": "CHPG2636",
+        "Underlying": "HPG",
+        "LastPrice": 10.0,
+        "RefP": 30.0,
+        "PriceChangePct": -66.67,
+        "TradingValueVND": 33084126.0,
+        "TotalVol": 1244700.0,
+        "SpreadPct": 100.0
       },
       {
         "StockCode": "CLPB2603",
@@ -198,14 +208,34 @@
         "SpreadPct": null
       },
       {
-        "StockCode": "CSHB2607",
-        "Underlying": "SHB",
-        "LastPrice": 20.0,
-        "RefP": 60.0,
+        "StockCode": "CACB2617",
+        "Underlying": "ACB",
+        "LastPrice": 10.0,
+        "RefP": 30.0,
         "PriceChangePct": -66.67,
-        "TradingValueVND": 596088.0,
-        "TotalVol": 20400.0,
-        "SpreadPct": 40.0
+        "TradingValueVND": 1004976.0,
+        "TotalVol": 50400.0,
+        "SpreadPct": 120.0
+      },
+      {
+        "StockCode": "CACB2621",
+        "Underlying": "ACB",
+        "LastPrice": 10.0,
+        "RefP": 30.0,
+        "PriceChangePct": -66.67,
+        "TradingValueVND": 635135.0,
+        "TotalVol": 29500.0,
+        "SpreadPct": 100.0
+      },
+      {
+        "StockCode": "CACB2607",
+        "Underlying": "ACB",
+        "LastPrice": 110.0,
+        "RefP": 320.0,
+        "PriceChangePct": -65.62,
+        "TradingValueVND": 7346040.0,
+        "TotalVol": 26000.0,
+        "SpreadPct": 87.18
       },
       {
         "StockCode": "CHPG2609",
@@ -213,39 +243,9 @@
         "LastPrice": 30.0,
         "RefP": 80.0,
         "PriceChangePct": -62.5,
-        "TradingValueVND": 4665672.0,
-        "TotalVol": 154800.0,
+        "TradingValueVND": 7296825.0,
+        "TotalVol": 242500.0,
         "SpreadPct": 90.91
-      },
-      {
-        "StockCode": "CHPG2606",
-        "Underlying": "HPG",
-        "LastPrice": 20.0,
-        "RefP": 50.0,
-        "PriceChangePct": -60.0,
-        "TradingValueVND": 14613690.0,
-        "TotalVol": 393900.0,
-        "SpreadPct": 40.0
-      },
-      {
-        "StockCode": "CVHM2610",
-        "Underlying": "VHM",
-        "LastPrice": 20.0,
-        "RefP": 40.0,
-        "PriceChangePct": -50.0,
-        "TradingValueVND": 17603052.0,
-        "TotalVol": 827600.0,
-        "SpreadPct": 40.0
-      },
-      {
-        "StockCode": "CFPT2533",
-        "Underlying": "FPT",
-        "LastPrice": 10.0,
-        "RefP": 20.0,
-        "PriceChangePct": -50.0,
-        "TradingValueVND": 830250.0,
-        "TotalVol": 81000.0,
-        "SpreadPct": 66.67
       }
     ],
     "all": [
@@ -256,11 +256,11 @@
         "lastPrice": 80.0,
         "refPrice": 80.0,
         "priceChangePct": 0.0,
-        "volume": 50000.0,
-        "valueVND": 3950000.0,
+        "volume": 50200.0,
+        "valueVND": 3965800.0,
         "spreadTicks": 1.0,
         "spreadPct": 13.33,
-        "valueSharePct": 0.02
+        "valueSharePct": 0.01
       },
       {
         "t": "CACB2517",
@@ -318,11 +318,11 @@
         "t": "CACB2607",
         "u": "ACB",
         "traded": true,
-        "lastPrice": 280.0,
+        "lastPrice": 110.0,
         "refPrice": 320.0,
-        "priceChangePct": -12.5,
-        "volume": 25900.0,
-        "valueVND": 7334880.0,
+        "priceChangePct": -65.62,
+        "volume": 26000.0,
+        "valueVND": 7346040.0,
         "spreadTicks": 17.0,
         "spreadPct": 87.18,
         "valueSharePct": 0.03
@@ -360,11 +360,11 @@
         "lastPrice": 450.0,
         "refPrice": 460.0,
         "priceChangePct": -2.17,
-        "volume": 210800.0,
-        "valueVND": 94459480.0,
+        "volume": 210900.0,
+        "valueVND": 94504290.0,
         "spreadTicks": 1.0,
         "spreadPct": 2.25,
-        "valueSharePct": 0.36
+        "valueSharePct": 0.35
       },
       {
         "t": "CACB2616",
@@ -383,11 +383,11 @@
         "t": "CACB2617",
         "u": "ACB",
         "traded": true,
-        "lastPrice": 20.0,
+        "lastPrice": 10.0,
         "refPrice": 30.0,
-        "priceChangePct": -33.33,
-        "volume": 50300.0,
-        "valueVND": 1003988.0,
+        "priceChangePct": -66.67,
+        "volume": 50400.0,
+        "valueVND": 1004976.0,
         "spreadTicks": 3.0,
         "spreadPct": 120.0,
         "valueSharePct": 0.0
@@ -435,11 +435,11 @@
         "t": "CACB2621",
         "u": "ACB",
         "traded": true,
-        "lastPrice": 30.0,
+        "lastPrice": 10.0,
         "refPrice": 30.0,
-        "priceChangePct": 0.0,
-        "volume": 19000.0,
-        "valueVND": 529910.0,
+        "priceChangePct": -66.67,
+        "volume": 29500.0,
+        "valueVND": 635135.0,
         "spreadTicks": 2.0,
         "spreadPct": 100.0,
         "valueSharePct": 0.0
@@ -448,14 +448,14 @@
         "t": "CACB2622",
         "u": "ACB",
         "traded": true,
-        "lastPrice": 220.0,
+        "lastPrice": 230.0,
         "refPrice": 240.0,
-        "priceChangePct": -8.33,
-        "volume": 654600.0,
-        "valueVND": 136425186.0,
+        "priceChangePct": -4.17,
+        "volume": 655200.0,
+        "valueVND": 136563336.0,
         "spreadTicks": 1.0,
         "spreadPct": 4.44,
-        "valueSharePct": 0.52
+        "valueSharePct": 0.5
       },
       {
         "t": "CACB2623",
@@ -464,11 +464,11 @@
         "lastPrice": 200.0,
         "refPrice": 220.0,
         "priceChangePct": -9.09,
-        "volume": 243800.0,
-        "valueVND": 47597074.0,
+        "volume": 243900.0,
+        "valueVND": 47619036.0,
         "spreadTicks": 1.0,
         "spreadPct": 4.88,
-        "valueSharePct": 0.18
+        "valueSharePct": 0.17
       },
       {
         "t": "CACB2624",
@@ -533,7 +533,7 @@
         "valueVND": 11918889.0,
         "spreadTicks": 1.0,
         "spreadPct": 2.11,
-        "valueSharePct": 0.05
+        "valueSharePct": 0.04
       },
       {
         "t": "CACB2629",
@@ -572,7 +572,7 @@
         "valueVND": 182316420.0,
         "spreadTicks": 1.0,
         "spreadPct": 1.29,
-        "valueSharePct": 0.69
+        "valueSharePct": 0.67
       },
       {
         "t": "CACB2632",
@@ -585,7 +585,7 @@
         "valueVND": 134318960.0,
         "spreadTicks": 1.0,
         "spreadPct": 1.44,
-        "valueSharePct": 0.51
+        "valueSharePct": 0.49
       },
       {
         "t": "CACB2633",
@@ -711,11 +711,11 @@
         "lastPrice": 40.0,
         "refPrice": 50.0,
         "priceChangePct": -20.0,
-        "volume": 237000.0,
-        "valueVND": 9480000.0,
+        "volume": 237100.0,
+        "valueVND": 9484000.0,
         "spreadTicks": 1.0,
         "spreadPct": 22.22,
-        "valueSharePct": 0.04
+        "valueSharePct": 0.03
       },
       {
         "t": "CFPT2611",
@@ -728,17 +728,17 @@
         "valueVND": 6718760.0,
         "spreadTicks": 1.0,
         "spreadPct": 13.33,
-        "valueSharePct": 0.03
+        "valueSharePct": 0.02
       },
       {
         "t": "CFPT2612",
         "u": "FPT",
         "traded": true,
-        "lastPrice": 50.0,
+        "lastPrice": 40.0,
         "refPrice": 50.0,
-        "priceChangePct": 0.0,
-        "volume": 282900.0,
-        "valueVND": 11477253.0,
+        "priceChangePct": -20.0,
+        "volume": 283900.0,
+        "valueVND": 11517823.0,
         "spreadTicks": 1.0,
         "spreadPct": 22.22,
         "valueSharePct": 0.04
@@ -747,11 +747,11 @@
         "t": "CFPT2614",
         "u": "FPT",
         "traded": true,
-        "lastPrice": 40.0,
+        "lastPrice": 50.0,
         "refPrice": 80.0,
-        "priceChangePct": -50.0,
-        "volume": 1200.0,
-        "valueVND": 63000.0,
+        "priceChangePct": -37.5,
+        "volume": 1300.0,
+        "valueVND": 68003.0,
         "spreadTicks": 2.0,
         "spreadPct": 40.0,
         "valueSharePct": 0.0
@@ -760,14 +760,14 @@
         "t": "CFPT2615",
         "u": "FPT",
         "traded": true,
-        "lastPrice": 70.0,
+        "lastPrice": 80.0,
         "refPrice": 80.0,
-        "priceChangePct": -12.5,
-        "volume": 307300.0,
-        "valueVND": 23004478.0,
+        "priceChangePct": 0.0,
+        "volume": 307400.0,
+        "valueVND": 23015038.0,
         "spreadTicks": 2.0,
         "spreadPct": 28.57,
-        "valueSharePct": 0.09
+        "valueSharePct": 0.08
       },
       {
         "t": "CFPT2617",
@@ -799,14 +799,14 @@
         "t": "CFPT2622",
         "u": "FPT",
         "traded": true,
-        "lastPrice": 170.0,
+        "lastPrice": 120.0,
         "refPrice": 120.0,
-        "priceChangePct": 41.67,
-        "volume": 221300.0,
-        "valueVND": 33480477.0,
+        "priceChangePct": 0.0,
+        "volume": 223700.0,
+        "valueVND": 33767515.0,
         "spreadTicks": 1.0,
         "spreadPct": 8.7,
-        "valueSharePct": 0.13
+        "valueSharePct": 0.12
       },
       {
         "t": "CFPT2623",
@@ -825,24 +825,24 @@
         "t": "CFPT2624",
         "u": "FPT",
         "traded": true,
-        "lastPrice": 90.0,
+        "lastPrice": 100.0,
         "refPrice": 100.0,
-        "priceChangePct": -10.0,
-        "volume": 706700.0,
-        "valueVND": 67405046.0,
+        "priceChangePct": 0.0,
+        "volume": 708200.0,
+        "valueVND": 67555198.0,
         "spreadTicks": 1.0,
         "spreadPct": 10.53,
-        "valueSharePct": 0.26
+        "valueSharePct": 0.25
       },
       {
         "t": "CFPT2625",
         "u": "FPT",
         "traded": true,
-        "lastPrice": 40.0,
+        "lastPrice": 20.0,
         "refPrice": 50.0,
-        "priceChangePct": -20.0,
-        "volume": 12000.0,
-        "valueVND": 351000.0,
+        "priceChangePct": -60.0,
+        "volume": 12100.0,
+        "valueVND": 352957.0,
         "spreadTicks": 2.0,
         "spreadPct": 66.67,
         "valueSharePct": 0.0
@@ -851,11 +851,11 @@
         "t": "CFPT2626",
         "u": "FPT",
         "traded": true,
-        "lastPrice": 90.0,
+        "lastPrice": 100.0,
         "refPrice": 100.0,
-        "priceChangePct": -10.0,
-        "volume": 60100.0,
-        "valueVND": 5936077.0,
+        "priceChangePct": 0.0,
+        "volume": 60200.0,
+        "valueVND": 5945954.0,
         "spreadTicks": 1.0,
         "spreadPct": 9.52,
         "valueSharePct": 0.02
@@ -871,7 +871,7 @@
         "valueVND": 14727200.0,
         "spreadTicks": 1.0,
         "spreadPct": 2.67,
-        "valueSharePct": 0.06
+        "valueSharePct": 0.05
       },
       {
         "t": "CFPT2628",
@@ -880,8 +880,8 @@
         "lastPrice": 210.0,
         "refPrice": 170.0,
         "priceChangePct": 23.53,
-        "volume": 34600.0,
-        "valueVND": 7176040.0,
+        "volume": 35900.0,
+        "valueVND": 7448891.0,
         "spreadTicks": 1.0,
         "spreadPct": 4.65,
         "valueSharePct": 0.03
@@ -919,34 +919,34 @@
         "lastPrice": 130.0,
         "refPrice": 130.0,
         "priceChangePct": 0.0,
-        "volume": 501100.0,
-        "valueVND": 63950382.0,
+        "volume": 501200.0,
+        "valueVND": 63963144.0,
         "spreadTicks": 1.0,
         "spreadPct": 7.41,
-        "valueSharePct": 0.24
+        "valueSharePct": 0.23
       },
       {
         "t": "CFPT2632",
         "u": "FPT",
         "traded": true,
-        "lastPrice": 30.0,
+        "lastPrice": 20.0,
         "refPrice": 30.0,
-        "priceChangePct": 0.0,
-        "volume": 17000.0,
-        "valueVND": 470050.0,
+        "priceChangePct": -33.33,
+        "volume": 302800.0,
+        "valueVND": 6186204.0,
         "spreadTicks": 1.0,
         "spreadPct": 66.67,
-        "valueSharePct": 0.0
+        "valueSharePct": 0.02
       },
       {
         "t": "CFPT2633",
         "u": "FPT",
         "traded": true,
-        "lastPrice": 140.0,
+        "lastPrice": 130.0,
         "refPrice": 140.0,
-        "priceChangePct": 0.0,
-        "volume": 359000.0,
-        "valueVND": 50561560.0,
+        "priceChangePct": -7.14,
+        "volume": 359300.0,
+        "valueVND": 50600219.0,
         "spreadTicks": 1.0,
         "spreadPct": 7.41,
         "valueSharePct": 0.19
@@ -955,14 +955,14 @@
         "t": "CFPT2634",
         "u": "FPT",
         "traded": true,
-        "lastPrice": 120.0,
+        "lastPrice": 110.0,
         "refPrice": 120.0,
-        "priceChangePct": 0.0,
-        "volume": 311100.0,
-        "valueVND": 38657286.0,
+        "priceChangePct": -8.33,
+        "volume": 311200.0,
+        "valueVND": 38666600.0,
         "spreadTicks": 1.0,
         "spreadPct": 8.7,
-        "valueSharePct": 0.15
+        "valueSharePct": 0.14
       },
       {
         "t": "CFPT2635",
@@ -975,7 +975,7 @@
         "valueVND": 9429952.0,
         "spreadTicks": 1.0,
         "spreadPct": 4.65,
-        "valueSharePct": 0.04
+        "valueSharePct": 0.03
       },
       {
         "t": "CFPT2636",
@@ -1111,27 +1111,27 @@
         "t": "CFPT2646",
         "u": "FPT",
         "traded": true,
-        "lastPrice": 370.0,
+        "lastPrice": 360.0,
         "refPrice": 320.0,
-        "priceChangePct": 15.62,
-        "volume": 412700.0,
-        "valueVND": 152278046.0,
+        "priceChangePct": 12.5,
+        "volume": 415900.0,
+        "valueVND": 153429669.0,
         "spreadTicks": 1.0,
         "spreadPct": 2.82,
-        "valueSharePct": 0.58
+        "valueSharePct": 0.56
       },
       {
         "t": "CFPT2647",
         "u": "FPT",
         "traded": true,
-        "lastPrice": 640.0,
+        "lastPrice": 670.0,
         "refPrice": 630.0,
-        "priceChangePct": 1.59,
-        "volume": 881900.0,
-        "valueVND": 557678284.0,
+        "priceChangePct": 6.35,
+        "volume": 886200.0,
+        "valueVND": 560556948.0,
         "spreadTicks": 1.0,
-        "spreadPct": 1.5,
-        "valueSharePct": 2.12
+        "spreadPct": 1.48,
+        "valueSharePct": 2.06
       },
       {
         "t": "CFPT2648",
@@ -1144,7 +1144,7 @@
         "valueVND": 88199744.0,
         "spreadTicks": 8.0,
         "spreadPct": 27.59,
-        "valueSharePct": 0.34
+        "valueSharePct": 0.32
       },
       {
         "t": "CFPT2649",
@@ -1170,7 +1170,7 @@
         "valueVND": 192346050.0,
         "spreadTicks": 1.0,
         "spreadPct": 0.97,
-        "valueSharePct": 0.73
+        "valueSharePct": 0.71
       },
       {
         "t": "CFPT2651",
@@ -1189,14 +1189,14 @@
         "t": "CHDB2509",
         "u": "HDB",
         "traded": true,
-        "lastPrice": 1000.0,
+        "lastPrice": 1030.0,
         "refPrice": 1120.0,
-        "priceChangePct": -10.71,
-        "volume": 266300.0,
-        "valueVND": 274680461.0,
+        "priceChangePct": -8.04,
+        "volume": 267400.0,
+        "valueVND": 275815078.0,
         "spreadTicks": 1.0,
         "spreadPct": 0.97,
-        "valueSharePct": 1.04
+        "valueSharePct": 1.01
       },
       {
         "t": "CHDB2603",
@@ -1215,11 +1215,11 @@
         "t": "CHDB2605",
         "u": "HDB",
         "traded": true,
-        "lastPrice": 110.0,
+        "lastPrice": 630.0,
         "refPrice": 690.0,
-        "priceChangePct": -84.06,
-        "volume": 3600.0,
-        "valueVND": 2248992.0,
+        "priceChangePct": -8.7,
+        "volume": 4100.0,
+        "valueVND": 2564017.0,
         "spreadTicks": 50.0,
         "spreadPct": 131.58,
         "valueSharePct": 0.01
@@ -1241,11 +1241,11 @@
         "t": "CHDB2608",
         "u": "HDB",
         "traded": true,
-        "lastPrice": 990.0,
+        "lastPrice": 1030.0,
         "refPrice": 1070.0,
-        "priceChangePct": -7.48,
-        "volume": 800.0,
-        "valueVND": 799000.0,
+        "priceChangePct": -3.74,
+        "volume": 900.0,
+        "valueVND": 901998.0,
         "spreadTicks": 3.0,
         "spreadPct": 2.96,
         "valueSharePct": 0.0
@@ -1261,7 +1261,7 @@
         "valueVND": 498204000.0,
         "spreadTicks": 1.0,
         "spreadPct": 0.8,
-        "valueSharePct": 1.89
+        "valueSharePct": 1.83
       },
       {
         "t": "CHDB2610",
@@ -1293,14 +1293,14 @@
         "t": "CHDB2612",
         "u": "HDB",
         "traded": true,
-        "lastPrice": 1520.0,
+        "lastPrice": 1580.0,
         "refPrice": 1580.0,
-        "priceChangePct": -3.8,
-        "volume": 222000.0,
-        "valueVND": 352529340.0,
+        "priceChangePct": 0.0,
+        "volume": 227000.0,
+        "valueVND": 360430600.0,
         "spreadTicks": 4.0,
         "spreadPct": 2.56,
-        "valueSharePct": 1.34
+        "valueSharePct": 1.32
       },
       {
         "t": "CHDB2613",
@@ -1326,7 +1326,7 @@
         "valueVND": 106079890.0,
         "spreadTicks": 1.0,
         "spreadPct": 1.02,
-        "valueSharePct": 0.4
+        "valueSharePct": 0.39
       },
       {
         "t": "CHDB2615",
@@ -1335,11 +1335,11 @@
         "lastPrice": 1340.0,
         "refPrice": 1390.0,
         "priceChangePct": -3.6,
-        "volume": 1300200.0,
-        "valueVND": 1702169832.0,
+        "volume": 1305200.0,
+        "valueVND": 1708872256.0,
         "spreadTicks": 2.0,
         "spreadPct": 1.5,
-        "valueSharePct": 6.47
+        "valueSharePct": 6.27
       },
       {
         "t": "CHDB2616",
@@ -1417,7 +1417,7 @@
         "valueVND": 168050100.0,
         "spreadTicks": 1.0,
         "spreadPct": 2.47,
-        "valueSharePct": 0.64
+        "valueSharePct": 0.62
       },
       {
         "t": "CHDB2622",
@@ -1430,7 +1430,7 @@
         "valueVND": 331527000.0,
         "spreadTicks": 1.0,
         "spreadPct": 1.06,
-        "valueSharePct": 1.26
+        "valueSharePct": 1.22
       },
       {
         "t": "CHDB2623",
@@ -1488,14 +1488,14 @@
         "t": "CHPG2605",
         "u": "HPG",
         "traded": true,
-        "lastPrice": 30.0,
+        "lastPrice": 20.0,
         "refPrice": 20.0,
-        "priceChangePct": 50.0,
-        "volume": 100.0,
-        "valueVND": 3000.0,
+        "priceChangePct": 0.0,
+        "volume": 70400.0,
+        "valueVND": 1408704.0,
         "spreadTicks": 1.0,
         "spreadPct": 40.0,
-        "valueSharePct": 0.0
+        "valueSharePct": 0.01
       },
       {
         "t": "CHPG2606",
@@ -1504,11 +1504,11 @@
         "lastPrice": 20.0,
         "refPrice": 50.0,
         "priceChangePct": -60.0,
-        "volume": 393900.0,
-        "valueVND": 14613690.0,
+        "volume": 573900.0,
+        "valueVND": 18215586.0,
         "spreadTicks": 1.0,
         "spreadPct": 40.0,
-        "valueSharePct": 0.06
+        "valueSharePct": 0.07
       },
       {
         "t": "CHPG2609",
@@ -1517,21 +1517,21 @@
         "lastPrice": 30.0,
         "refPrice": 80.0,
         "priceChangePct": -62.5,
-        "volume": 154800.0,
-        "valueVND": 4665672.0,
+        "volume": 242500.0,
+        "valueVND": 7296825.0,
         "spreadTicks": 5.0,
         "spreadPct": 90.91,
-        "valueSharePct": 0.02
+        "valueSharePct": 0.03
       },
       {
         "t": "CHPG2610",
         "u": "HPG",
         "traded": true,
-        "lastPrice": 20.0,
+        "lastPrice": 10.0,
         "refPrice": 40.0,
-        "priceChangePct": -50.0,
-        "volume": 25800.0,
-        "valueVND": 516000.0,
+        "priceChangePct": -75.0,
+        "volume": 25900.0,
+        "valueVND": 516964.0,
         "spreadTicks": 2.0,
         "spreadPct": 100.0,
         "valueSharePct": 0.0
@@ -1553,11 +1553,11 @@
         "t": "CHPG2615",
         "u": "HPG",
         "traded": true,
-        "lastPrice": 90.0,
+        "lastPrice": 50.0,
         "refPrice": 90.0,
-        "priceChangePct": 0.0,
-        "volume": 100.0,
-        "valueVND": 9000.0,
+        "priceChangePct": -44.44,
+        "volume": 200.0,
+        "valueVND": 14000.0,
         "spreadTicks": 3.0,
         "spreadPct": 46.15,
         "valueSharePct": 0.0
@@ -1612,7 +1612,7 @@
         "valueVND": 9250500.0,
         "spreadTicks": 1.0,
         "spreadPct": 11.76,
-        "valueSharePct": 0.04
+        "valueSharePct": 0.03
       },
       {
         "t": "CHPG2626",
@@ -1638,7 +1638,7 @@
         "valueVND": 12183040.0,
         "spreadTicks": 6.0,
         "spreadPct": 13.95,
-        "valueSharePct": 0.05
+        "valueSharePct": 0.04
       },
       {
         "t": "CHPG2628",
@@ -1651,7 +1651,7 @@
         "valueVND": 163364894.0,
         "spreadTicks": 1.0,
         "spreadPct": 1.87,
-        "valueSharePct": 0.62
+        "valueSharePct": 0.6
       },
       {
         "t": "CHPG2629",
@@ -1696,11 +1696,11 @@
         "t": "CHPG2632",
         "u": "HPG",
         "traded": true,
-        "lastPrice": 70.0,
+        "lastPrice": 100.0,
         "refPrice": 130.0,
-        "priceChangePct": -46.15,
-        "volume": 256200.0,
-        "valueVND": 19015164.0,
+        "priceChangePct": -23.08,
+        "volume": 256400.0,
+        "valueVND": 19035136.0,
         "spreadTicks": 3.0,
         "spreadPct": 35.29,
         "valueSharePct": 0.07
@@ -1709,27 +1709,27 @@
         "t": "CHPG2633",
         "u": "HPG",
         "traded": true,
-        "lastPrice": 160.0,
+        "lastPrice": 170.0,
         "refPrice": 160.0,
-        "priceChangePct": 0.0,
-        "volume": 81000.0,
-        "valueVND": 12960000.0,
+        "priceChangePct": 6.25,
+        "volume": 131000.0,
+        "valueVND": 21460420.0,
         "spreadTicks": 1.0,
         "spreadPct": 5.71,
-        "valueSharePct": 0.05
+        "valueSharePct": 0.08
       },
       {
         "t": "CHPG2634",
         "u": "HPG",
         "traded": true,
-        "lastPrice": 260.0,
+        "lastPrice": 250.0,
         "refPrice": 240.0,
-        "priceChangePct": 8.33,
-        "volume": 1534900.0,
-        "valueVND": 366027603.0,
+        "priceChangePct": 4.17,
+        "volume": 1543800.0,
+        "valueVND": 368258052.0,
         "spreadTicks": 1.0,
         "spreadPct": 3.92,
-        "valueSharePct": 1.39
+        "valueSharePct": 1.35
       },
       {
         "t": "CHPG2635",
@@ -1738,8 +1738,8 @@
         "lastPrice": 80.0,
         "refPrice": 70.0,
         "priceChangePct": 14.29,
-        "volume": 406600.0,
-        "valueVND": 30393350.0,
+        "volume": 431600.0,
+        "valueVND": 32395896.0,
         "spreadTicks": null,
         "spreadPct": null,
         "valueSharePct": 0.12
@@ -1748,14 +1748,14 @@
         "t": "CHPG2636",
         "u": "HPG",
         "traded": true,
-        "lastPrice": 30.0,
+        "lastPrice": 10.0,
         "refPrice": 30.0,
-        "priceChangePct": 0.0,
-        "volume": 1244500.0,
-        "valueVND": 33078810.0,
+        "priceChangePct": -66.67,
+        "volume": 1244700.0,
+        "valueVND": 33084126.0,
         "spreadTicks": 2.0,
         "spreadPct": 100.0,
-        "valueSharePct": 0.13
+        "valueSharePct": 0.12
       },
       {
         "t": "CHPG2637",
@@ -1764,8 +1764,8 @@
         "lastPrice": 120.0,
         "refPrice": 120.0,
         "priceChangePct": 0.0,
-        "volume": 205000.0,
-        "valueVND": 21939100.0,
+        "volume": 205200.0,
+        "valueVND": 21964608.0,
         "spreadTicks": 5.0,
         "spreadPct": 52.63,
         "valueSharePct": 0.08
@@ -1774,14 +1774,14 @@
         "t": "CHPG2638",
         "u": "HPG",
         "traded": true,
-        "lastPrice": 340.0,
+        "lastPrice": 320.0,
         "refPrice": 320.0,
-        "priceChangePct": 6.25,
-        "volume": 191300.0,
-        "valueVND": 62235629.0,
+        "priceChangePct": 0.0,
+        "volume": 191500.0,
+        "valueVND": 62298780.0,
         "spreadTicks": 1.0,
         "spreadPct": 3.08,
-        "valueSharePct": 0.24
+        "valueSharePct": 0.23
       },
       {
         "t": "CHPG2639",
@@ -1790,8 +1790,8 @@
         "lastPrice": 370.0,
         "refPrice": 380.0,
         "priceChangePct": -2.63,
-        "volume": 43200.0,
-        "valueVND": 15253920.0,
+        "volume": 43500.0,
+        "valueVND": 15365070.0,
         "spreadTicks": 1.0,
         "spreadPct": 2.67,
         "valueSharePct": 0.06
@@ -1800,14 +1800,14 @@
         "t": "CHPG2640",
         "u": "HPG",
         "traded": true,
-        "lastPrice": 590.0,
+        "lastPrice": 570.0,
         "refPrice": 570.0,
-        "priceChangePct": 3.51,
-        "volume": 982900.0,
-        "valueVND": 550836818.0,
+        "priceChangePct": 0.0,
+        "volume": 983100.0,
+        "valueVND": 550948902.0,
         "spreadTicks": 3.0,
         "spreadPct": 5.13,
-        "valueSharePct": 2.09
+        "valueSharePct": 2.02
       },
       {
         "t": "CHPG2641",
@@ -2002,7 +2002,7 @@
         "valueVND": 71430975.0,
         "spreadTicks": 1.0,
         "spreadPct": 1.42,
-        "valueSharePct": 0.27
+        "valueSharePct": 0.26
       },
       {
         "t": "CHPG2656",
@@ -2015,7 +2015,7 @@
         "valueVND": 117762414.0,
         "spreadTicks": 1.0,
         "spreadPct": 0.75,
-        "valueSharePct": 0.45
+        "valueSharePct": 0.43
       },
       {
         "t": "CHPG2657",
@@ -2271,11 +2271,11 @@
         "lastPrice": 80.0,
         "refPrice": 60.0,
         "priceChangePct": 33.33,
-        "volume": 371400.0,
-        "valueVND": 29712000.0,
+        "volume": 521400.0,
+        "valueVND": 41712000.0,
         "spreadTicks": 1.0,
         "spreadPct": 11.76,
-        "valueSharePct": 0.11
+        "valueSharePct": 0.15
       },
       {
         "t": "CMBB2603",
@@ -2310,8 +2310,8 @@
         "lastPrice": 20.0,
         "refPrice": 20.0,
         "priceChangePct": 0.0,
-        "volume": 24200.0,
-        "valueVND": 491986.0,
+        "volume": 26500.0,
+        "valueVND": 537950.0,
         "spreadTicks": 1.0,
         "spreadPct": 66.67,
         "valueSharePct": 0.0
@@ -2346,11 +2346,11 @@
         "t": "CMBB2615",
         "u": "MBB",
         "traded": true,
-        "lastPrice": 150.0,
+        "lastPrice": 140.0,
         "refPrice": 140.0,
-        "priceChangePct": 7.14,
-        "volume": 12500.0,
-        "valueVND": 1579000.0,
+        "priceChangePct": 0.0,
+        "volume": 12600.0,
+        "valueVND": 1593018.0,
         "spreadTicks": 2.0,
         "spreadPct": 15.38,
         "valueSharePct": 0.01
@@ -2392,7 +2392,7 @@
         "valueVND": 305539818.0,
         "spreadTicks": 2.0,
         "spreadPct": 2.33,
-        "valueSharePct": 1.16
+        "valueSharePct": 1.12
       },
       {
         "t": "CMBB2619",
@@ -2462,28 +2462,28 @@
       {
         "t": "CMBB2624",
         "u": "MBB",
-        "traded": false,
-        "lastPrice": null,
+        "traded": true,
+        "lastPrice": 300.0,
         "refPrice": 300.0,
-        "priceChangePct": null,
-        "volume": null,
-        "valueVND": null,
+        "priceChangePct": 0.0,
+        "volume": 3100.0,
+        "valueVND": 930000.0,
         "spreadTicks": 1.0,
         "spreadPct": 3.28,
-        "valueSharePct": null
+        "valueSharePct": 0.0
       },
       {
         "t": "CMBB2625",
         "u": "MBB",
         "traded": true,
-        "lastPrice": 680.0,
+        "lastPrice": 690.0,
         "refPrice": 650.0,
-        "priceChangePct": 4.62,
-        "volume": 1059900.0,
-        "valueVND": 735591798.0,
+        "priceChangePct": 6.15,
+        "volume": 1159900.0,
+        "valueVND": 804587833.0,
         "spreadTicks": 2.0,
         "spreadPct": 2.94,
-        "valueSharePct": 2.8
+        "valueSharePct": 2.95
       },
       {
         "t": "CMBB2626",
@@ -2502,14 +2502,14 @@
         "t": "CMBB2627",
         "u": "MBB",
         "traded": true,
-        "lastPrice": 810.0,
+        "lastPrice": 800.0,
         "refPrice": 860.0,
-        "priceChangePct": -5.81,
-        "volume": 219800.0,
-        "valueVND": 187408074.0,
+        "priceChangePct": -6.98,
+        "volume": 221600.0,
+        "valueVND": 188847520.0,
         "spreadTicks": 1.0,
         "spreadPct": 1.26,
-        "valueSharePct": 0.71
+        "valueSharePct": 0.69
       },
       {
         "t": "CMBB2628",
@@ -2652,7 +2652,7 @@
         "valueVND": 55809700.0,
         "spreadTicks": 1.0,
         "spreadPct": 1.63,
-        "valueSharePct": 0.21
+        "valueSharePct": 0.2
       },
       {
         "t": "CMSN2621",
@@ -2661,11 +2661,11 @@
         "lastPrice": 70.0,
         "refPrice": 80.0,
         "priceChangePct": -12.5,
-        "volume": 282800.0,
-        "valueVND": 28477960.0,
+        "volume": 282900.0,
+        "valueVND": 28485201.0,
         "spreadTicks": 2.0,
         "spreadPct": 25.0,
-        "valueSharePct": 0.11
+        "valueSharePct": 0.1
       },
       {
         "t": "CMSN2622",
@@ -2710,14 +2710,14 @@
         "t": "CMSN2625",
         "u": "MSN",
         "traded": true,
-        "lastPrice": 300.0,
+        "lastPrice": 290.0,
         "refPrice": 320.0,
-        "priceChangePct": -6.25,
-        "volume": 534400.0,
-        "valueVND": 163264544.0,
+        "priceChangePct": -9.38,
+        "volume": 604400.0,
+        "valueVND": 183562324.0,
         "spreadTicks": 1.0,
         "spreadPct": 3.39,
-        "valueSharePct": 0.62
+        "valueSharePct": 0.67
       },
       {
         "t": "CMSN2626",
@@ -2726,8 +2726,8 @@
         "lastPrice": 550.0,
         "refPrice": 620.0,
         "priceChangePct": -11.29,
-        "volume": 265300.0,
-        "valueVND": 168067550.0,
+        "volume": 278000.0,
+        "valueVND": 175051040.0,
         "spreadTicks": 1.0,
         "spreadPct": 1.83,
         "valueSharePct": 0.64
@@ -2739,11 +2739,11 @@
         "lastPrice": 450.0,
         "refPrice": 490.0,
         "priceChangePct": -8.16,
-        "volume": 252100.0,
-        "valueVND": 122578583.0,
+        "volume": 252500.0,
+        "valueVND": 122757925.0,
         "spreadTicks": 1.0,
-        "spreadPct": 2.2,
-        "valueSharePct": 0.47
+        "spreadPct": 2.25,
+        "valueSharePct": 0.45
       },
       {
         "t": "CMSN2628",
@@ -2752,50 +2752,50 @@
         "lastPrice": 1260.0,
         "refPrice": 1310.0,
         "priceChangePct": -3.82,
-        "volume": 186000.0,
-        "valueVND": 247532520.0,
-        "spreadTicks": 1.0,
-        "spreadPct": 0.79,
-        "valueSharePct": 0.94
+        "volume": 186100.0,
+        "valueVND": 247658158.0,
+        "spreadTicks": 3.0,
+        "spreadPct": 2.41,
+        "valueSharePct": 0.91
       },
       {
         "t": "CMSN2629",
         "u": "MSN",
         "traded": true,
-        "lastPrice": 950.0,
+        "lastPrice": 930.0,
         "refPrice": 970.0,
-        "priceChangePct": -2.06,
-        "volume": 69200.0,
-        "valueVND": 69874700.0,
-        "spreadTicks": 1.0,
-        "spreadPct": 1.07,
-        "valueSharePct": 0.27
+        "priceChangePct": -4.12,
+        "volume": 69300.0,
+        "valueVND": 69968052.0,
+        "spreadTicks": 10.0,
+        "spreadPct": 11.36,
+        "valueSharePct": 0.26
       },
       {
         "t": "CMSN2630",
         "u": "MSN",
         "traded": true,
-        "lastPrice": 540.0,
+        "lastPrice": 520.0,
         "refPrice": 540.0,
-        "priceChangePct": 0.0,
-        "volume": 6700.0,
-        "valueVND": 3182031.0,
-        "spreadTicks": 6.0,
-        "spreadPct": 10.91,
+        "priceChangePct": -3.7,
+        "volume": 7200.0,
+        "valueVND": 3442032.0,
+        "spreadTicks": 10.0,
+        "spreadPct": 18.87,
         "valueSharePct": 0.01
       },
       {
         "t": "CMSN2631",
         "u": "MSN",
         "traded": true,
-        "lastPrice": 390.0,
+        "lastPrice": 380.0,
         "refPrice": 410.0,
-        "priceChangePct": -4.88,
-        "volume": 329900.0,
-        "valueVND": 131112157.0,
+        "priceChangePct": -7.32,
+        "volume": 383300.0,
+        "valueVND": 151403500.0,
         "spreadTicks": 1.0,
         "spreadPct": 2.6,
-        "valueSharePct": 0.5
+        "valueSharePct": 0.56
       },
       {
         "t": "CMSN2632",
@@ -2886,7 +2886,7 @@
         "valueVND": 58404225.0,
         "spreadTicks": 1.0,
         "spreadPct": 1.44,
-        "valueSharePct": 0.22
+        "valueSharePct": 0.21
       },
       {
         "t": "CMSN2639",
@@ -2925,7 +2925,7 @@
         "valueVND": 75980050.0,
         "spreadTicks": 1.0,
         "spreadPct": 1.31,
-        "valueSharePct": 0.29
+        "valueSharePct": 0.28
       },
       {
         "t": "CMSN2642",
@@ -2938,7 +2938,7 @@
         "valueVND": 109424965.0,
         "spreadTicks": 1.0,
         "spreadPct": 0.79,
-        "valueSharePct": 0.42
+        "valueSharePct": 0.4
       },
       {
         "t": "CMSN2643",
@@ -2964,7 +2964,7 @@
         "valueVND": 229333885.0,
         "spreadTicks": 3.0,
         "spreadPct": 4.32,
-        "valueSharePct": 0.87
+        "valueSharePct": 0.84
       },
       {
         "t": "CMWG2527",
@@ -3035,14 +3035,14 @@
         "t": "CMWG2616",
         "u": "MWG",
         "traded": true,
-        "lastPrice": 180.0,
+        "lastPrice": 190.0,
         "refPrice": 170.0,
-        "priceChangePct": 5.88,
-        "volume": 68700.0,
-        "valueVND": 12205929.0,
+        "priceChangePct": 11.76,
+        "volume": 100700.0,
+        "valueVND": 18286113.0,
         "spreadTicks": 2.0,
         "spreadPct": 11.11,
-        "valueSharePct": 0.05
+        "valueSharePct": 0.07
       },
       {
         "t": "CMWG2617",
@@ -3055,7 +3055,7 @@
         "valueVND": 22708439.0,
         "spreadTicks": 2.0,
         "spreadPct": 10.0,
-        "valueSharePct": 0.09
+        "valueSharePct": 0.08
       },
       {
         "t": "CMWG2618",
@@ -3094,7 +3094,7 @@
         "valueVND": 404780568.0,
         "spreadTicks": 1.0,
         "spreadPct": 0.78,
-        "valueSharePct": 1.54
+        "valueSharePct": 1.49
       },
       {
         "t": "CMWG2621",
@@ -3142,63 +3142,63 @@
         "lastPrice": 270.0,
         "refPrice": 230.0,
         "priceChangePct": 17.39,
-        "volume": 19000.0,
-        "valueVND": 5110050.0,
+        "volume": 119000.0,
+        "valueVND": 32109770.0,
         "spreadTicks": 1.0,
         "spreadPct": 3.77,
-        "valueSharePct": 0.02
+        "valueSharePct": 0.12
       },
       {
         "t": "CMWG2625",
         "u": "MWG",
         "traded": true,
-        "lastPrice": 460.0,
+        "lastPrice": 470.0,
         "refPrice": 440.0,
-        "priceChangePct": 4.55,
-        "volume": 91900.0,
-        "valueVND": 41954188.0,
+        "priceChangePct": 6.82,
+        "volume": 92000.0,
+        "valueVND": 42000760.0,
         "spreadTicks": 1.0,
         "spreadPct": 2.15,
-        "valueSharePct": 0.16
+        "valueSharePct": 0.15
       },
       {
         "t": "CMWG2626",
         "u": "MWG",
         "traded": true,
-        "lastPrice": 180.0,
+        "lastPrice": 120.0,
         "refPrice": 170.0,
-        "priceChangePct": 5.88,
-        "volume": 947300.0,
-        "valueVND": 170930812.0,
-        "spreadTicks": 10.0,
-        "spreadPct": 76.92,
-        "valueSharePct": 0.65
+        "priceChangePct": -29.41,
+        "volume": 947600.0,
+        "valueVND": 170965992.0,
+        "spreadTicks": 6.0,
+        "spreadPct": 40.0,
+        "valueSharePct": 0.63
       },
       {
         "t": "CMWG2627",
         "u": "MWG",
         "traded": true,
-        "lastPrice": 910.0,
+        "lastPrice": 900.0,
         "refPrice": 840.0,
-        "priceChangePct": 8.33,
-        "volume": 274200.0,
-        "valueVND": 242082954.0,
+        "priceChangePct": 7.14,
+        "volume": 275200.0,
+        "valueVND": 242985088.0,
         "spreadTicks": 3.0,
         "spreadPct": 3.39,
-        "valueSharePct": 0.92
+        "valueSharePct": 0.89
       },
       {
         "t": "CMWG2628",
         "u": "MWG",
         "traded": true,
-        "lastPrice": 660.0,
+        "lastPrice": 670.0,
         "refPrice": 670.0,
-        "priceChangePct": -1.49,
-        "volume": 194000.0,
-        "valueVND": 133307100.0,
+        "priceChangePct": 0.0,
+        "volume": 194500.0,
+        "valueVND": 133642895.0,
         "spreadTicks": 2.0,
         "spreadPct": 2.99,
-        "valueSharePct": 0.51
+        "valueSharePct": 0.49
       },
       {
         "t": "CMWG2629",
@@ -3220,11 +3220,11 @@
         "lastPrice": 360.0,
         "refPrice": 350.0,
         "priceChangePct": 2.86,
-        "volume": 440100.0,
-        "valueVND": 162335286.0,
+        "volume": 472500.0,
+        "valueVND": 173998125.0,
         "spreadTicks": 1.0,
         "spreadPct": 2.82,
-        "valueSharePct": 0.62
+        "valueSharePct": 0.64
       },
       {
         "t": "CMWG2631",
@@ -3237,7 +3237,7 @@
         "valueVND": 393245806.0,
         "spreadTicks": 1.0,
         "spreadPct": 1.29,
-        "valueSharePct": 1.5
+        "valueSharePct": 1.44
       },
       {
         "t": "CMWG2632",
@@ -3263,7 +3263,7 @@
         "valueVND": 83690180.0,
         "spreadTicks": 1.0,
         "spreadPct": 1.26,
-        "valueSharePct": 0.32
+        "valueSharePct": 0.31
       },
       {
         "t": "CMWG2634",
@@ -3276,7 +3276,7 @@
         "valueVND": 879263742.0,
         "spreadTicks": 1.0,
         "spreadPct": 0.72,
-        "valueSharePct": 3.34
+        "valueSharePct": 3.23
       },
       {
         "t": "CMWG2635",
@@ -3321,14 +3321,14 @@
         "t": "CSHB2607",
         "u": "SHB",
         "traded": true,
-        "lastPrice": 20.0,
+        "lastPrice": 30.0,
         "refPrice": 60.0,
-        "priceChangePct": -66.67,
-        "volume": 20400.0,
-        "valueVND": 596088.0,
-        "spreadTicks": 1.0,
-        "spreadPct": 40.0,
-        "valueSharePct": 0.0
+        "priceChangePct": -50.0,
+        "volume": 59000.0,
+        "valueVND": 1754070.0,
+        "spreadTicks": 3.0,
+        "spreadPct": 66.67,
+        "valueSharePct": 0.01
       },
       {
         "t": "CSHB2612",
@@ -3402,8 +3402,8 @@
         "lastPrice": 30.0,
         "refPrice": 40.0,
         "priceChangePct": -25.0,
-        "volume": 700.0,
-        "valueVND": 22001.0,
+        "volume": 800.0,
+        "valueVND": 25000.0,
         "spreadTicks": 1.0,
         "spreadPct": 28.57,
         "valueSharePct": 0.0
@@ -3419,7 +3419,7 @@
         "valueVND": 55029501.0,
         "spreadTicks": 1.0,
         "spreadPct": 10.53,
-        "valueSharePct": 0.21
+        "valueSharePct": 0.2
       },
       {
         "t": "CSHB2619",
@@ -3441,11 +3441,11 @@
         "lastPrice": 280.0,
         "refPrice": 270.0,
         "priceChangePct": 3.7,
-        "volume": 36700.0,
-        "valueVND": 9856152.0,
+        "volume": 46700.0,
+        "valueVND": 12656167.0,
         "spreadTicks": 1.0,
         "spreadPct": 3.51,
-        "valueSharePct": 0.04
+        "valueSharePct": 0.05
       },
       {
         "t": "CSHB2621",
@@ -3458,7 +3458,7 @@
         "valueVND": 6592040.0,
         "spreadTicks": 1.0,
         "spreadPct": 2.53,
-        "valueSharePct": 0.03
+        "valueSharePct": 0.02
       },
       {
         "t": "CSHB2622",
@@ -3571,11 +3571,11 @@
         "lastPrice": 540.0,
         "refPrice": 560.0,
         "priceChangePct": -3.57,
-        "volume": 10100.0,
-        "valueVND": 5523993.0,
+        "volume": 16100.0,
+        "valueVND": 8764035.0,
         "spreadTicks": 1.0,
         "spreadPct": 1.83,
-        "valueSharePct": 0.02
+        "valueSharePct": 0.03
       },
       {
         "t": "CSHB2631",
@@ -3640,7 +3640,7 @@
         "valueVND": 204700160.0,
         "spreadTicks": 2.0,
         "spreadPct": 2.56,
-        "valueSharePct": 0.78
+        "valueSharePct": 0.75
       },
       {
         "t": "CSSB2604",
@@ -3666,7 +3666,7 @@
         "valueVND": 12004860.0,
         "spreadTicks": 1.0,
         "spreadPct": 2.47,
-        "valueSharePct": 0.05
+        "valueSharePct": 0.04
       },
       {
         "t": "CSSB2609",
@@ -3679,7 +3679,7 @@
         "valueVND": 9316012.0,
         "spreadTicks": 1.0,
         "spreadPct": 2.35,
-        "valueSharePct": 0.04
+        "valueSharePct": 0.03
       },
       {
         "t": "CSSB2610",
@@ -3744,7 +3744,7 @@
         "valueVND": 120939750.0,
         "spreadTicks": 1.0,
         "spreadPct": 0.5,
-        "valueSharePct": 0.46
+        "valueSharePct": 0.44
       },
       {
         "t": "CSTB2537",
@@ -3779,8 +3779,8 @@
         "lastPrice": 1110.0,
         "refPrice": 1150.0,
         "priceChangePct": -3.48,
-        "volume": 34800.0,
-        "valueVND": 37454892.0,
+        "volume": 35500.0,
+        "valueVND": 38232080.0,
         "spreadTicks": 6.0,
         "spreadPct": 5.5,
         "valueSharePct": 0.14
@@ -3844,8 +3844,8 @@
         "lastPrice": 240.0,
         "refPrice": 260.0,
         "priceChangePct": -7.69,
-        "volume": 417700.0,
-        "valueVND": 105937074.0,
+        "volume": 434700.0,
+        "valueVND": 110018223.0,
         "spreadTicks": 1.0,
         "spreadPct": 4.26,
         "valueSharePct": 0.4
@@ -3887,7 +3887,7 @@
         "valueVND": 79790782.0,
         "spreadTicks": 1.0,
         "spreadPct": 2.15,
-        "valueSharePct": 0.3
+        "valueSharePct": 0.29
       },
       {
         "t": "CSTB2623",
@@ -3900,7 +3900,7 @@
         "valueVND": 135378020.0,
         "spreadTicks": 1.0,
         "spreadPct": 1.01,
-        "valueSharePct": 0.51
+        "valueSharePct": 0.5
       },
       {
         "t": "CSTB2624",
@@ -3922,8 +3922,8 @@
         "lastPrice": 20.0,
         "refPrice": 190.0,
         "priceChangePct": -89.47,
-        "volume": 44400.0,
-        "valueVND": 6195132.0,
+        "volume": 44500.0,
+        "valueVND": 6197070.0,
         "spreadTicks": 11.0,
         "spreadPct": 146.67,
         "valueSharePct": 0.02
@@ -3939,7 +3939,7 @@
         "valueVND": 46822059.0,
         "spreadTicks": 2.0,
         "spreadPct": 1.2,
-        "valueSharePct": 0.18
+        "valueSharePct": 0.17
       },
       {
         "t": "CSTB2627",
@@ -3965,7 +3965,7 @@
         "valueVND": 50206104.0,
         "spreadTicks": 1.0,
         "spreadPct": 1.9,
-        "valueSharePct": 0.19
+        "valueSharePct": 0.18
       },
       {
         "t": "CSTB2629",
@@ -3978,7 +3978,7 @@
         "valueVND": 153209525.0,
         "spreadTicks": 1.0,
         "spreadPct": 3.51,
-        "valueSharePct": 0.58
+        "valueSharePct": 0.56
       },
       {
         "t": "CSTB2630",
@@ -3997,14 +3997,14 @@
         "t": "CSTB2631",
         "u": "STB",
         "traded": true,
-        "lastPrice": 270.0,
+        "lastPrice": 280.0,
         "refPrice": 300.0,
-        "priceChangePct": -10.0,
-        "volume": 363200.0,
-        "valueVND": 100166928.0,
+        "priceChangePct": -6.67,
+        "volume": 364200.0,
+        "valueVND": 100446360.0,
         "spreadTicks": 1.0,
         "spreadPct": 3.64,
-        "valueSharePct": 0.38
+        "valueSharePct": 0.37
       },
       {
         "t": "CSTB2632",
@@ -4121,7 +4121,7 @@
         "valueVND": 119309740.0,
         "spreadTicks": 1.0,
         "spreadPct": 0.63,
-        "valueSharePct": 0.45
+        "valueSharePct": 0.44
       },
       {
         "t": "CSTB2641",
@@ -4166,14 +4166,14 @@
         "t": "CTCB2521",
         "u": "TCB",
         "traded": true,
-        "lastPrice": 180.0,
+        "lastPrice": 190.0,
         "refPrice": 180.0,
-        "priceChangePct": 0.0,
-        "volume": 586000.0,
-        "valueVND": 105954660.0,
+        "priceChangePct": 5.56,
+        "volume": 586100.0,
+        "valueVND": 105972741.0,
         "spreadTicks": 1.0,
         "spreadPct": 5.41,
-        "valueSharePct": 0.4
+        "valueSharePct": 0.39
       },
       {
         "t": "CTCB2523",
@@ -4212,20 +4212,20 @@
         "valueVND": 28500000.0,
         "spreadTicks": 1.0,
         "spreadPct": 1.68,
-        "valueSharePct": 0.11
+        "valueSharePct": 0.1
       },
       {
         "t": "CTCB2611",
         "u": "TCB",
         "traded": true,
-        "lastPrice": 310.0,
+        "lastPrice": 320.0,
         "refPrice": 350.0,
-        "priceChangePct": -11.43,
-        "volume": 55300.0,
-        "valueVND": 19456199.0,
+        "priceChangePct": -8.57,
+        "volume": 275500.0,
+        "valueVND": 89920445.0,
         "spreadTicks": 1.0,
-        "spreadPct": 3.28,
-        "valueSharePct": 0.07
+        "spreadPct": 3.08,
+        "valueSharePct": 0.33
       },
       {
         "t": "CTCB2612",
@@ -4238,7 +4238,7 @@
         "valueVND": 108164587.0,
         "spreadTicks": 9.0,
         "spreadPct": 13.53,
-        "valueSharePct": 0.41
+        "valueSharePct": 0.4
       },
       {
         "t": "CTCB2613",
@@ -4264,19 +4264,19 @@
         "valueVND": 98265414.0,
         "spreadTicks": 1.0,
         "spreadPct": 2.53,
-        "valueSharePct": 0.37
+        "valueSharePct": 0.36
       },
       {
         "t": "CTCB2615",
         "u": "TCB",
         "traded": true,
-        "lastPrice": 160.0,
+        "lastPrice": 80.0,
         "refPrice": 130.0,
-        "priceChangePct": 23.08,
-        "volume": 200.0,
-        "valueVND": 22000.0,
-        "spreadTicks": 7.0,
-        "spreadPct": 66.67,
+        "priceChangePct": -38.46,
+        "volume": 800.0,
+        "valueVND": 70000.0,
+        "spreadTicks": 6.0,
+        "spreadPct": 54.55,
         "valueSharePct": 0.0
       },
       {
@@ -4303,7 +4303,7 @@
         "valueVND": 131902935.0,
         "spreadTicks": 2.0,
         "spreadPct": 2.99,
-        "valueSharePct": 0.5
+        "valueSharePct": 0.48
       },
       {
         "t": "CTCB2618",
@@ -4312,8 +4312,8 @@
         "lastPrice": 370.0,
         "refPrice": 350.0,
         "priceChangePct": 5.71,
-        "volume": 152900.0,
-        "valueVND": 55099044.0,
+        "volume": 157900.0,
+        "valueVND": 56948214.0,
         "spreadTicks": 1.0,
         "spreadPct": 2.67,
         "valueSharePct": 0.21
@@ -4325,11 +4325,11 @@
         "lastPrice": 400.0,
         "refPrice": 370.0,
         "priceChangePct": 8.11,
-        "volume": 563400.0,
-        "valueVND": 218418912.0,
+        "volume": 572400.0,
+        "valueVND": 222016788.0,
         "spreadTicks": 1.0,
         "spreadPct": 2.47,
-        "valueSharePct": 0.83
+        "valueSharePct": 0.81
       },
       {
         "t": "CTCB2620",
@@ -4338,24 +4338,24 @@
         "lastPrice": 30.0,
         "refPrice": 30.0,
         "priceChangePct": 0.0,
-        "volume": 1020800.0,
-        "valueVND": 15587616.0,
-        "spreadTicks": 2.0,
-        "spreadPct": 100.0,
+        "volume": 1021500.0,
+        "valueVND": 15608520.0,
+        "spreadTicks": 1.0,
+        "spreadPct": 40.0,
         "valueSharePct": 0.06
       },
       {
         "t": "CTCB2621",
         "u": "TCB",
         "traded": true,
-        "lastPrice": 530.0,
+        "lastPrice": 480.0,
         "refPrice": 510.0,
-        "priceChangePct": 3.92,
-        "volume": 133200.0,
-        "valueVND": 70081848.0,
+        "priceChangePct": -5.88,
+        "volume": 133400.0,
+        "valueVND": 70177738.0,
         "spreadTicks": 5.0,
         "spreadPct": 9.9,
-        "valueSharePct": 0.27
+        "valueSharePct": 0.26
       },
       {
         "t": "CTCB2622",
@@ -4364,10 +4364,10 @@
         "lastPrice": 440.0,
         "refPrice": 450.0,
         "priceChangePct": -2.22,
-        "volume": 37500.0,
-        "valueVND": 16489875.0,
-        "spreadTicks": 1.0,
-        "spreadPct": 2.25,
+        "volume": 37700.0,
+        "valueVND": 16577821.0,
+        "spreadTicks": 6.0,
+        "spreadPct": 14.63,
         "valueSharePct": 0.06
       },
       {
@@ -4394,7 +4394,7 @@
         "valueVND": 375304896.0,
         "spreadTicks": 1.0,
         "spreadPct": 3.08,
-        "valueSharePct": 1.43
+        "valueSharePct": 1.38
       },
       {
         "t": "CTCB2625",
@@ -4433,7 +4433,7 @@
         "valueVND": 155660208.0,
         "spreadTicks": 1.0,
         "spreadPct": 1.23,
-        "valueSharePct": 0.59
+        "valueSharePct": 0.57
       },
       {
         "t": "CTCB2628",
@@ -4446,7 +4446,7 @@
         "valueVND": 73124226.0,
         "spreadTicks": 1.0,
         "spreadPct": 0.75,
-        "valueSharePct": 0.28
+        "valueSharePct": 0.27
       },
       {
         "t": "CTCB2629",
@@ -4478,11 +4478,11 @@
         "t": "CTPB2605",
         "u": "TPB",
         "traded": true,
-        "lastPrice": 170.0,
+        "lastPrice": 180.0,
         "refPrice": 190.0,
-        "priceChangePct": -10.53,
-        "volume": 22200.0,
-        "valueVND": 3803970.0,
+        "priceChangePct": -5.26,
+        "volume": 22300.0,
+        "valueVND": 3821997.0,
         "spreadTicks": 1.0,
         "spreadPct": 5.71,
         "valueSharePct": 0.01
@@ -4530,11 +4530,11 @@
         "t": "CTPB2610",
         "u": "TPB",
         "traded": true,
-        "lastPrice": 20.0,
+        "lastPrice": 10.0,
         "refPrice": 20.0,
-        "priceChangePct": 0.0,
-        "volume": 400.0,
-        "valueVND": 6000.0,
+        "priceChangePct": -50.0,
+        "volume": 500.0,
+        "valueVND": 7000.0,
         "spreadTicks": 1.0,
         "spreadPct": 66.67,
         "valueSharePct": 0.0
@@ -4543,11 +4543,11 @@
         "t": "CTPB2611",
         "u": "TPB",
         "traded": true,
-        "lastPrice": 560.0,
+        "lastPrice": 570.0,
         "refPrice": 540.0,
-        "priceChangePct": 3.7,
-        "volume": 400.0,
-        "valueVND": 199000.0,
+        "priceChangePct": 5.56,
+        "volume": 900.0,
+        "valueVND": 484002.0,
         "spreadTicks": 2.0,
         "spreadPct": 3.57,
         "valueSharePct": 0.0
@@ -4582,53 +4582,53 @@
         "t": "CVHM2603",
         "u": "VHM",
         "traded": true,
-        "lastPrice": 2800.0,
+        "lastPrice": 2740.0,
         "refPrice": 3010.0,
-        "priceChangePct": -6.98,
-        "volume": 306300.0,
-        "valueVND": 831534051.0,
+        "priceChangePct": -8.97,
+        "volume": 306500.0,
+        "valueVND": 832080070.0,
         "spreadTicks": 24.0,
         "spreadPct": 9.16,
-        "valueSharePct": 3.16
+        "valueSharePct": 3.05
       },
       {
         "t": "CVHM2604",
         "u": "VHM",
         "traded": true,
-        "lastPrice": 1780.0,
+        "lastPrice": 1940.0,
         "refPrice": 2050.0,
-        "priceChangePct": -13.17,
-        "volume": 56600.0,
-        "valueVND": 105066014.0,
-        "spreadTicks": 23.0,
-        "spreadPct": 12.53,
-        "valueSharePct": 0.4
+        "priceChangePct": -5.37,
+        "volume": 56700.0,
+        "valueVND": 105260148.0,
+        "spreadTicks": 22.0,
+        "spreadPct": 12.02,
+        "valueSharePct": 0.39
       },
       {
         "t": "CVHM2609",
         "u": "VHM",
         "traded": true,
-        "lastPrice": 1190.0,
+        "lastPrice": 900.0,
         "refPrice": 1180.0,
-        "priceChangePct": 0.85,
-        "volume": 92600.0,
-        "valueVND": 92545366.0,
-        "spreadTicks": 3.0,
-        "spreadPct": 3.39,
-        "valueSharePct": 0.35
+        "priceChangePct": -23.73,
+        "volume": 124700.0,
+        "valueVND": 121435354.0,
+        "spreadTicks": 1.0,
+        "spreadPct": 1.1,
+        "valueSharePct": 0.45
       },
       {
         "t": "CVHM2610",
         "u": "VHM",
         "traded": true,
-        "lastPrice": 20.0,
+        "lastPrice": 30.0,
         "refPrice": 40.0,
-        "priceChangePct": -50.0,
-        "volume": 827600.0,
-        "valueVND": 17603052.0,
+        "priceChangePct": -25.0,
+        "volume": 827800.0,
+        "valueVND": 17607306.0,
         "spreadTicks": 1.0,
         "spreadPct": 40.0,
-        "valueSharePct": 0.07
+        "valueSharePct": 0.06
       },
       {
         "t": "CVHM2611",
@@ -4641,7 +4641,7 @@
         "valueVND": 9415952.0,
         "spreadTicks": 1.0,
         "spreadPct": 2.47,
-        "valueSharePct": 0.04
+        "valueSharePct": 0.03
       },
       {
         "t": "CVHM2614",
@@ -4667,33 +4667,33 @@
         "valueVND": 230058962.0,
         "spreadTicks": 1.0,
         "spreadPct": 2.82,
-        "valueSharePct": 0.87
+        "valueSharePct": 0.84
       },
       {
         "t": "CVHM2616",
         "u": "VHM",
-        "traded": false,
-        "lastPrice": null,
+        "traded": true,
+        "lastPrice": 1030.0,
         "refPrice": 1130.0,
-        "priceChangePct": null,
-        "volume": null,
-        "valueVND": null,
+        "priceChangePct": -8.85,
+        "volume": 2700.0,
+        "valueVND": 2781000.0,
         "spreadTicks": 3.0,
         "spreadPct": 2.87,
-        "valueSharePct": null
+        "valueSharePct": 0.01
       },
       {
         "t": "CVHM2617",
         "u": "VHM",
         "traded": true,
-        "lastPrice": 830.0,
+        "lastPrice": 810.0,
         "refPrice": 1200.0,
-        "priceChangePct": -30.83,
-        "volume": 43700.0,
-        "valueVND": 35077990.0,
+        "priceChangePct": -32.5,
+        "volume": 46500.0,
+        "valueVND": 37346010.0,
         "spreadTicks": 3.0,
         "spreadPct": 3.77,
-        "valueSharePct": 0.13
+        "valueSharePct": 0.14
       },
       {
         "t": "CVHM2618",
@@ -4702,8 +4702,8 @@
         "lastPrice": 230.0,
         "refPrice": 270.0,
         "priceChangePct": -14.81,
-        "volume": 20800.0,
-        "valueVND": 5065008.0,
+        "volume": 20900.0,
+        "valueVND": 5087896.0,
         "spreadTicks": 1.0,
         "spreadPct": 4.44,
         "valueSharePct": 0.02
@@ -4712,11 +4712,11 @@
         "t": "CVHM2619",
         "u": "VHM",
         "traded": true,
-        "lastPrice": 220.0,
+        "lastPrice": 210.0,
         "refPrice": 260.0,
-        "priceChangePct": -15.38,
-        "volume": 235600.0,
-        "valueVND": 53141936.0,
+        "priceChangePct": -19.23,
+        "volume": 238800.0,
+        "valueVND": 53815968.0,
         "spreadTicks": 1.0,
         "spreadPct": 4.65,
         "valueSharePct": 0.2
@@ -4738,11 +4738,11 @@
         "t": "CVHM2621",
         "u": "VHM",
         "traded": true,
-        "lastPrice": 250.0,
+        "lastPrice": 240.0,
         "refPrice": 310.0,
-        "priceChangePct": -19.35,
-        "volume": 120300.0,
-        "valueVND": 31691832.0,
+        "priceChangePct": -22.58,
+        "volume": 120600.0,
+        "valueVND": 31763628.0,
         "spreadTicks": 1.0,
         "spreadPct": 4.08,
         "valueSharePct": 0.12
@@ -4751,13 +4751,13 @@
         "t": "CVHM2622",
         "u": "VHM",
         "traded": true,
-        "lastPrice": 290.0,
+        "lastPrice": 280.0,
         "refPrice": 380.0,
-        "priceChangePct": -23.68,
-        "volume": 47600.0,
-        "valueVND": 13983928.0,
-        "spreadTicks": 1.0,
-        "spreadPct": 3.51,
+        "priceChangePct": -26.32,
+        "volume": 47900.0,
+        "valueVND": 14068230.0,
+        "spreadTicks": 9.0,
+        "spreadPct": 36.73,
         "valueSharePct": 0.05
       },
       {
@@ -4972,14 +4972,14 @@
         "t": "CVIB2611",
         "u": "VIB",
         "traded": true,
-        "lastPrice": 420.0,
+        "lastPrice": 450.0,
         "refPrice": 440.0,
-        "priceChangePct": -4.55,
-        "volume": 344800.0,
-        "valueVND": 154025608.0,
-        "spreadTicks": 1.0,
-        "spreadPct": 2.41,
-        "valueSharePct": 0.59
+        "priceChangePct": 2.27,
+        "volume": 634800.0,
+        "valueVND": 284523708.0,
+        "spreadTicks": 3.0,
+        "spreadPct": 6.45,
+        "valueSharePct": 1.04
       },
       {
         "t": "CVIB2612",
@@ -4992,7 +4992,7 @@
         "valueVND": 224173392.0,
         "spreadTicks": 1.0,
         "spreadPct": 3.17,
-        "valueSharePct": 0.85
+        "valueSharePct": 0.82
       },
       {
         "t": "CVIB2613",
@@ -5031,7 +5031,7 @@
         "valueVND": 215410660.0,
         "spreadTicks": 1.0,
         "spreadPct": 1.65,
-        "valueSharePct": 0.82
+        "valueSharePct": 0.79
       },
       {
         "t": "CVIB2616",
@@ -5044,7 +5044,7 @@
         "valueVND": 132060390.0,
         "spreadTicks": 1.0,
         "spreadPct": 1.8,
-        "valueSharePct": 0.5
+        "valueSharePct": 0.48
       },
       {
         "t": "CVIB2617",
@@ -5057,7 +5057,7 @@
         "valueVND": 236449340.0,
         "spreadTicks": 1.0,
         "spreadPct": 0.91,
-        "valueSharePct": 0.9
+        "valueSharePct": 0.87
       },
       {
         "t": "CVIB2618",
@@ -5070,46 +5070,46 @@
         "valueVND": 201258015.0,
         "spreadTicks": 1.0,
         "spreadPct": 0.73,
-        "valueSharePct": 0.77
+        "valueSharePct": 0.74
       },
       {
         "t": "CVIC2516",
         "u": "VIC",
         "traded": true,
-        "lastPrice": 26600.0,
+        "lastPrice": 26920.0,
         "refPrice": 28660.0,
-        "priceChangePct": -7.19,
-        "volume": 4000.0,
-        "valueVND": 106989000.0,
+        "priceChangePct": -6.07,
+        "volume": 4100.0,
+        "valueVND": 109680986.0,
         "spreadTicks": 29.0,
         "spreadPct": 1.08,
-        "valueSharePct": 0.41
+        "valueSharePct": 0.4
       },
       {
         "t": "CVIC2603",
         "u": "VIC",
         "traded": true,
-        "lastPrice": 460.0,
+        "lastPrice": 450.0,
         "refPrice": 630.0,
-        "priceChangePct": -26.98,
-        "volume": 266600.0,
-        "valueVND": 119020904.0,
+        "priceChangePct": -28.57,
+        "volume": 267600.0,
+        "valueVND": 119470020.0,
         "spreadTicks": 1.0,
         "spreadPct": 2.25,
-        "valueSharePct": 0.45
+        "valueSharePct": 0.44
       },
       {
         "t": "CVIC2604",
         "u": "VIC",
         "traded": true,
-        "lastPrice": 780.0,
+        "lastPrice": 800.0,
         "refPrice": 1020.0,
-        "priceChangePct": -23.53,
-        "volume": 121300.0,
-        "valueVND": 93918951.0,
+        "priceChangePct": -21.57,
+        "volume": 122300.0,
+        "valueVND": 94718904.0,
         "spreadTicks": 61.0,
         "spreadPct": 120.79,
-        "valueSharePct": 0.36
+        "valueSharePct": 0.35
       },
       {
         "t": "CVIC2607",
@@ -5122,7 +5122,7 @@
         "valueVND": 117891784.0,
         "spreadTicks": 5.0,
         "spreadPct": 1.98,
-        "valueSharePct": 0.45
+        "valueSharePct": 0.43
       },
       {
         "t": "CVIC2608",
@@ -5154,66 +5154,66 @@
         "t": "CVIC2610",
         "u": "VIC",
         "traded": true,
-        "lastPrice": 2430.0,
+        "lastPrice": 2400.0,
         "refPrice": 2810.0,
-        "priceChangePct": -13.52,
-        "volume": 21500.0,
-        "valueVND": 54855960.0,
+        "priceChangePct": -14.59,
+        "volume": 21700.0,
+        "valueVND": 55336085.0,
         "spreadTicks": 2.0,
         "spreadPct": 0.84,
-        "valueSharePct": 0.21
+        "valueSharePct": 0.2
       },
       {
         "t": "CVIC2611",
         "u": "VIC",
         "traded": true,
-        "lastPrice": 1620.0,
+        "lastPrice": 1670.0,
         "refPrice": 2080.0,
-        "priceChangePct": -22.12,
-        "volume": 21800.0,
-        "valueVND": 37196904.0,
+        "priceChangePct": -19.71,
+        "volume": 28600.0,
+        "valueVND": 48553076.0,
         "spreadTicks": 2.0,
         "spreadPct": 1.19,
-        "valueSharePct": 0.14
+        "valueSharePct": 0.18
       },
       {
         "t": "CVIC2612",
         "u": "VIC",
         "traded": true,
-        "lastPrice": 950.0,
+        "lastPrice": 840.0,
         "refPrice": 1350.0,
-        "priceChangePct": -29.63,
-        "volume": 777000.0,
-        "valueVND": 746386200.0,
+        "priceChangePct": -37.78,
+        "volume": 777200.0,
+        "valueVND": 746555004.0,
         "spreadTicks": 12.0,
         "spreadPct": 13.33,
-        "valueSharePct": 2.84
+        "valueSharePct": 2.74
       },
       {
         "t": "CVIC2613",
         "u": "VIC",
         "traded": true,
-        "lastPrice": 2790.0,
+        "lastPrice": 2680.0,
         "refPrice": 3400.0,
-        "priceChangePct": -17.94,
-        "volume": 175200.0,
-        "valueVND": 489317832.0,
-        "spreadTicks": 12.0,
-        "spreadPct": 4.38,
-        "valueSharePct": 1.86
+        "priceChangePct": -21.18,
+        "volume": 175300.0,
+        "valueVND": 489586605.0,
+        "spreadTicks": 1.0,
+        "spreadPct": 0.37,
+        "valueSharePct": 1.8
       },
       {
         "t": "CVIC2614",
         "u": "VIC",
         "traded": true,
-        "lastPrice": 2610.0,
+        "lastPrice": 2490.0,
         "refPrice": 3300.0,
-        "priceChangePct": -20.91,
-        "volume": 194400.0,
-        "valueVND": 533140056.0,
+        "priceChangePct": -24.55,
+        "volume": 194800.0,
+        "valueVND": 534137704.0,
         "spreadTicks": 13.0,
         "spreadPct": 5.09,
-        "valueSharePct": 2.03
+        "valueSharePct": 1.96
       },
       {
         "t": "CVIC2615",
@@ -5226,7 +5226,7 @@
         "valueVND": 69188886.0,
         "spreadTicks": 1.0,
         "spreadPct": 0.65,
-        "valueSharePct": 0.26
+        "valueSharePct": 0.25
       },
       {
         "t": "CVIC2616",
@@ -5278,7 +5278,7 @@
         "valueVND": 83724084.0,
         "spreadTicks": 1.0,
         "spreadPct": 0.45,
-        "valueSharePct": 0.32
+        "valueSharePct": 0.31
       },
       {
         "t": "CVIC2620",
@@ -5291,7 +5291,7 @@
         "valueVND": 73084000.0,
         "spreadTicks": 1.0,
         "spreadPct": 0.41,
-        "valueSharePct": 0.28
+        "valueSharePct": 0.27
       },
       {
         "t": "CVJC2603",
@@ -5356,7 +5356,7 @@
         "valueVND": 27900072.0,
         "spreadTicks": 1.0,
         "spreadPct": 1.18,
-        "valueSharePct": 0.11
+        "valueSharePct": 0.1
       },
       {
         "t": "CVJC2609",
@@ -5369,7 +5369,7 @@
         "valueVND": 25260040.0,
         "spreadTicks": 1.0,
         "spreadPct": 0.97,
-        "valueSharePct": 0.1
+        "valueSharePct": 0.09
       },
       {
         "t": "CVNM2523",
@@ -5382,17 +5382,17 @@
         "valueVND": 38663264.0,
         "spreadTicks": 1.0,
         "spreadPct": 15.38,
-        "valueSharePct": 0.15
+        "valueSharePct": 0.14
       },
       {
         "t": "CVNM2601",
         "u": "VNM",
         "traded": true,
-        "lastPrice": 40.0,
+        "lastPrice": 50.0,
         "refPrice": 30.0,
-        "priceChangePct": 33.33,
-        "volume": 505000.0,
-        "valueVND": 23371400.0,
+        "priceChangePct": 66.67,
+        "volume": 505100.0,
+        "valueVND": 23376028.0,
         "spreadTicks": 1.0,
         "spreadPct": 22.22,
         "valueSharePct": 0.09
@@ -5414,14 +5414,14 @@
         "t": "CVNM2605",
         "u": "VNM",
         "traded": true,
-        "lastPrice": 240.0,
+        "lastPrice": 230.0,
         "refPrice": 170.0,
-        "priceChangePct": 41.18,
-        "volume": 626600.0,
-        "valueVND": 137237932.0,
+        "priceChangePct": 35.29,
+        "volume": 806500.0,
+        "valueVND": 178615555.0,
         "spreadTicks": 1.0,
-        "spreadPct": 4.08,
-        "valueSharePct": 0.52
+        "spreadPct": 4.26,
+        "valueSharePct": 0.66
       },
       {
         "t": "CVNM2606",
@@ -5434,7 +5434,7 @@
         "valueVND": 112860000.0,
         "spreadTicks": 2.0,
         "spreadPct": 3.51,
-        "valueSharePct": 0.43
+        "valueSharePct": 0.41
       },
       {
         "t": "CVNM2613",
@@ -5447,7 +5447,7 @@
         "valueVND": 20301870.0,
         "spreadTicks": 9.0,
         "spreadPct": 14.17,
-        "valueSharePct": 0.08
+        "valueSharePct": 0.07
       },
       {
         "t": "CVNM2614",
@@ -5466,27 +5466,27 @@
         "t": "CVNM2615",
         "u": "VNM",
         "traded": true,
-        "lastPrice": 1600.0,
+        "lastPrice": 1610.0,
         "refPrice": 1470.0,
-        "priceChangePct": 8.84,
-        "volume": 319500.0,
-        "valueVND": 513113805.0,
+        "priceChangePct": 9.52,
+        "volume": 322500.0,
+        "valueVND": 517941450.0,
         "spreadTicks": 1.0,
         "spreadPct": 0.62,
-        "valueSharePct": 1.95
+        "valueSharePct": 1.9
       },
       {
         "t": "CVNM2616",
         "u": "VNM",
         "traded": true,
-        "lastPrice": 80.0,
+        "lastPrice": 90.0,
         "refPrice": 80.0,
-        "priceChangePct": 0.0,
-        "volume": 738700.0,
-        "valueVND": 85615330.0,
+        "priceChangePct": 12.5,
+        "volume": 738800.0,
+        "valueVND": 85626920.0,
         "spreadTicks": 3.0,
         "spreadPct": 31.58,
-        "valueSharePct": 0.33
+        "valueSharePct": 0.31
       },
       {
         "t": "CVNM2617",
@@ -5499,7 +5499,7 @@
         "valueVND": 115215507.0,
         "spreadTicks": 1.0,
         "spreadPct": 2.3,
-        "valueSharePct": 0.44
+        "valueSharePct": 0.42
       },
       {
         "t": "CVNM2618",
@@ -5531,11 +5531,11 @@
         "t": "CVNM2620",
         "u": "VNM",
         "traded": true,
-        "lastPrice": 30.0,
+        "lastPrice": 20.0,
         "refPrice": 20.0,
-        "priceChangePct": 50.0,
-        "volume": 494500.0,
-        "valueVND": 9711980.0,
+        "priceChangePct": 0.0,
+        "volume": 495000.0,
+        "valueVND": 9721800.0,
         "spreadTicks": 1.0,
         "spreadPct": 40.0,
         "valueSharePct": 0.04
@@ -5544,26 +5544,26 @@
         "t": "CVNM2621",
         "u": "VNM",
         "traded": true,
-        "lastPrice": 570.0,
+        "lastPrice": 560.0,
         "refPrice": 380.0,
-        "priceChangePct": 50.0,
-        "volume": 71100.0,
-        "valueVND": 37931850.0,
-        "spreadTicks": 1.0,
-        "spreadPct": 1.77,
+        "priceChangePct": 47.37,
+        "volume": 71200.0,
+        "valueVND": 37988048.0,
+        "spreadTicks": 12.0,
+        "spreadPct": 23.53,
         "valueSharePct": 0.14
       },
       {
         "t": "CVNM2622",
         "u": "VNM",
         "traded": true,
-        "lastPrice": 410.0,
+        "lastPrice": 400.0,
         "refPrice": 310.0,
-        "priceChangePct": 32.26,
-        "volume": 47600.0,
-        "valueVND": 19418896.0,
-        "spreadTicks": 1.0,
-        "spreadPct": 2.47,
+        "priceChangePct": 29.03,
+        "volume": 47700.0,
+        "valueVND": 19459215.0,
+        "spreadTicks": 12.0,
+        "spreadPct": 34.29,
         "valueSharePct": 0.07
       },
       {
@@ -5700,11 +5700,11 @@
         "t": "CVNM2633",
         "u": "VNM",
         "traded": true,
-        "lastPrice": 840.0,
+        "lastPrice": 800.0,
         "refPrice": 730.0,
-        "priceChangePct": 15.07,
-        "volume": 2000.0,
-        "valueVND": 1541000.0,
+        "priceChangePct": 9.59,
+        "volume": 2100.0,
+        "valueVND": 1620990.0,
         "spreadTicks": 5.0,
         "spreadPct": 6.45,
         "valueSharePct": 0.01
@@ -5733,7 +5733,7 @@
         "valueVND": 271215546.0,
         "spreadTicks": 1.0,
         "spreadPct": 1.09,
-        "valueSharePct": 1.03
+        "valueSharePct": 1.0
       },
       {
         "t": "CVNM2636",
@@ -5746,7 +5746,7 @@
         "valueVND": 161250372.0,
         "spreadTicks": 1.0,
         "spreadPct": 0.77,
-        "valueSharePct": 0.61
+        "valueSharePct": 0.59
       },
       {
         "t": "CVNM2637",
@@ -5781,8 +5781,8 @@
         "lastPrice": 10.0,
         "refPrice": 10.0,
         "priceChangePct": 0.0,
-        "volume": 650700.0,
-        "valueVND": 6507000.0,
+        "volume": 650800.0,
+        "valueVND": 6508000.0,
         "spreadTicks": null,
         "spreadPct": null,
         "valueSharePct": 0.02
@@ -5820,11 +5820,11 @@
         "lastPrice": 280.0,
         "refPrice": 320.0,
         "priceChangePct": -12.5,
-        "volume": 1053700.0,
-        "valueVND": 312696012.0,
+        "volume": 1080300.0,
+        "valueVND": 320146905.0,
         "spreadTicks": 1.0,
         "spreadPct": 3.64,
-        "valueSharePct": 1.19
+        "valueSharePct": 1.17
       },
       {
         "t": "CVPB2609",
@@ -5869,14 +5869,14 @@
         "t": "CVPB2615",
         "u": "VPB",
         "traded": true,
-        "lastPrice": 360.0,
+        "lastPrice": 350.0,
         "refPrice": 370.0,
-        "priceChangePct": -2.7,
-        "volume": 221100.0,
-        "valueVND": 76175583.0,
+        "priceChangePct": -5.41,
+        "volume": 242800.0,
+        "valueVND": 83770856.0,
         "spreadTicks": 1.0,
-        "spreadPct": 2.9,
-        "valueSharePct": 0.29
+        "spreadPct": 2.82,
+        "valueSharePct": 0.31
       },
       {
         "t": "CVPB2616",
@@ -5895,14 +5895,14 @@
         "t": "CVPB2617",
         "u": "VPB",
         "traded": true,
-        "lastPrice": 870.0,
+        "lastPrice": 900.0,
         "refPrice": 840.0,
-        "priceChangePct": 3.57,
-        "volume": 96000.0,
-        "valueVND": 84102720.0,
-        "spreadTicks": 3.0,
-        "spreadPct": 3.39,
-        "valueSharePct": 0.32
+        "priceChangePct": 7.14,
+        "volume": 96200.0,
+        "valueVND": 84282744.0,
+        "spreadTicks": 13.0,
+        "spreadPct": 13.9,
+        "valueSharePct": 0.31
       },
       {
         "t": "CVPB2618",
@@ -5915,32 +5915,32 @@
         "valueVND": 379735494.0,
         "spreadTicks": 1.0,
         "spreadPct": 1.13,
-        "valueSharePct": 1.44
+        "valueSharePct": 1.39
       },
       {
         "t": "CVPB2619",
         "u": "VPB",
-        "traded": false,
-        "lastPrice": null,
+        "traded": true,
+        "lastPrice": 110.0,
         "refPrice": 120.0,
-        "priceChangePct": null,
-        "volume": null,
-        "valueVND": null,
-        "spreadTicks": 1.0,
-        "spreadPct": 9.52,
-        "valueSharePct": null
+        "priceChangePct": -8.33,
+        "volume": 180000.0,
+        "valueVND": 19800000.0,
+        "spreadTicks": 2.0,
+        "spreadPct": 18.18,
+        "valueSharePct": 0.07
       },
       {
         "t": "CVPB2620",
         "u": "VPB",
         "traded": true,
-        "lastPrice": 50.0,
+        "lastPrice": 70.0,
         "refPrice": 80.0,
-        "priceChangePct": -37.5,
-        "volume": 255800.0,
-        "valueVND": 18215518.0,
-        "spreadTicks": 2.0,
-        "spreadPct": 33.33,
+        "priceChangePct": -12.5,
+        "volume": 259800.0,
+        "valueVND": 18495162.0,
+        "spreadTicks": 3.0,
+        "spreadPct": 46.15,
         "valueSharePct": 0.07
       },
       {
@@ -5950,24 +5950,24 @@
         "lastPrice": 320.0,
         "refPrice": 300.0,
         "priceChangePct": 6.67,
-        "volume": 3100.0,
-        "valueVND": 991008.0,
+        "volume": 5100.0,
+        "valueVND": 1630980.0,
         "spreadTicks": 1.0,
         "spreadPct": 3.17,
-        "valueSharePct": 0.0
+        "valueSharePct": 0.01
       },
       {
         "t": "CVPB2622",
         "u": "VPB",
         "traded": true,
-        "lastPrice": 930.0,
+        "lastPrice": 950.0,
         "refPrice": 920.0,
-        "priceChangePct": 1.09,
-        "volume": 2800.0,
-        "valueVND": 2522996.0,
+        "priceChangePct": 3.26,
+        "volume": 12800.0,
+        "valueVND": 12023040.0,
         "spreadTicks": 2.0,
         "spreadPct": 2.13,
-        "valueSharePct": 0.01
+        "valueSharePct": 0.04
       },
       {
         "t": "CVPB2623",
@@ -5986,14 +5986,14 @@
         "t": "CVPB2624",
         "u": "VPB",
         "traded": true,
-        "lastPrice": 270.0,
+        "lastPrice": 280.0,
         "refPrice": 270.0,
-        "priceChangePct": 0.0,
-        "volume": 306700.0,
-        "valueVND": 80542487.0,
+        "priceChangePct": 3.7,
+        "volume": 306900.0,
+        "valueVND": 80598078.0,
         "spreadTicks": 1.0,
         "spreadPct": 3.64,
-        "valueSharePct": 0.31
+        "valueSharePct": 0.3
       },
       {
         "t": "CVPB2625",
@@ -6002,21 +6002,21 @@
         "lastPrice": 240.0,
         "refPrice": 240.0,
         "priceChangePct": 0.0,
-        "volume": 2883900.0,
-        "valueVND": 613174818.0,
+        "volume": 3051900.0,
+        "valueVND": 653472828.0,
         "spreadTicks": 1.0,
-        "spreadPct": 4.26,
-        "valueSharePct": 2.33
+        "spreadPct": 4.08,
+        "valueSharePct": 2.4
       },
       {
         "t": "CVPB2626",
         "u": "VPB",
         "traded": true,
-        "lastPrice": 50.0,
+        "lastPrice": 40.0,
         "refPrice": 40.0,
-        "priceChangePct": 25.0,
-        "volume": 124400.0,
-        "valueVND": 4922508.0,
+        "priceChangePct": 0.0,
+        "volume": 124800.0,
+        "valueVND": 4939584.0,
         "spreadTicks": 2.0,
         "spreadPct": 50.0,
         "valueSharePct": 0.02
@@ -6028,23 +6028,23 @@
         "lastPrice": 550.0,
         "refPrice": 520.0,
         "priceChangePct": 5.77,
-        "volume": 485200.0,
-        "valueVND": 244448612.0,
+        "volume": 491100.0,
+        "valueVND": 247696107.0,
         "spreadTicks": 3.0,
         "spreadPct": 5.61,
-        "valueSharePct": 0.93
+        "valueSharePct": 0.91
       },
       {
         "t": "CVPB2628",
         "u": "VPB",
         "traded": true,
-        "lastPrice": 480.0,
+        "lastPrice": 470.0,
         "refPrice": 560.0,
-        "priceChangePct": -14.29,
-        "volume": 220100.0,
-        "valueVND": 103352357.0,
-        "spreadTicks": 2.0,
-        "spreadPct": 4.17,
+        "priceChangePct": -16.07,
+        "volume": 227200.0,
+        "valueVND": 106690848.0,
+        "spreadTicks": 3.0,
+        "spreadPct": 6.59,
         "valueSharePct": 0.39
       },
       {
@@ -6064,14 +6064,14 @@
         "t": "CVPB2630",
         "u": "VPB",
         "traded": true,
-        "lastPrice": 280.0,
+        "lastPrice": 290.0,
         "refPrice": 280.0,
-        "priceChangePct": 0.0,
-        "volume": 1799700.0,
-        "valueVND": 507659376.0,
-        "spreadTicks": 2.0,
-        "spreadPct": 6.9,
-        "valueSharePct": 1.93
+        "priceChangePct": 3.57,
+        "volume": 1830300.0,
+        "valueVND": 516528963.0,
+        "spreadTicks": 1.0,
+        "spreadPct": 3.39,
+        "valueSharePct": 1.9
       },
       {
         "t": "CVPB2631",
@@ -6167,28 +6167,28 @@
       {
         "t": "CVPB2638",
         "u": "VPB",
-        "traded": false,
-        "lastPrice": null,
+        "traded": true,
+        "lastPrice": 580.0,
         "refPrice": 650.0,
-        "priceChangePct": null,
-        "volume": null,
-        "valueVND": null,
+        "priceChangePct": -10.77,
+        "volume": 200.0,
+        "valueVND": 116000.0,
         "spreadTicks": 1.0,
         "spreadPct": 1.74,
-        "valueSharePct": null
+        "valueSharePct": 0.0
       },
       {
         "t": "CVPB2639",
         "u": "VPB",
         "traded": true,
-        "lastPrice": 140.0,
+        "lastPrice": 150.0,
         "refPrice": 160.0,
-        "priceChangePct": -12.5,
-        "volume": 256000.0,
-        "valueVND": 36321280.0,
+        "priceChangePct": -6.25,
+        "volume": 256100.0,
+        "valueVND": 36338029.0,
         "spreadTicks": 1.0,
         "spreadPct": 6.9,
-        "valueSharePct": 0.14
+        "valueSharePct": 0.13
       },
       {
         "t": "CVPB2640",
@@ -6201,7 +6201,7 @@
         "valueVND": 99340109.0,
         "spreadTicks": 1.0,
         "spreadPct": 2.53,
-        "valueSharePct": 0.38
+        "valueSharePct": 0.36
       },
       {
         "t": "CVPB2641",
@@ -6249,11 +6249,11 @@
         "lastPrice": 270.0,
         "refPrice": 460.0,
         "priceChangePct": -41.3,
-        "volume": 76100.0,
-        "valueVND": 21330830.0,
-        "spreadTicks": 15.0,
-        "spreadPct": 76.92,
-        "valueSharePct": 0.08
+        "volume": 126000.0,
+        "valueVND": 34803720.0,
+        "spreadTicks": 3.0,
+        "spreadPct": 10.53,
+        "valueSharePct": 0.13
       },
       {
         "t": "CVPB2645",
@@ -6314,8 +6314,8 @@
         "lastPrice": 110.0,
         "refPrice": 120.0,
         "priceChangePct": -8.33,
-        "volume": 205600.0,
-        "valueVND": 24081928.0,
+        "volume": 210600.0,
+        "valueVND": 24631776.0,
         "spreadTicks": 1.0,
         "spreadPct": 8.7,
         "valueSharePct": 0.09
@@ -6370,33 +6370,33 @@
         "valueVND": 65716152.0,
         "spreadTicks": 1.0,
         "spreadPct": 4.88,
-        "valueSharePct": 0.25
+        "valueSharePct": 0.24
       },
       {
         "t": "CVRE2609",
         "u": "VRE",
         "traded": true,
-        "lastPrice": 840.0,
+        "lastPrice": 900.0,
         "refPrice": 890.0,
-        "priceChangePct": -5.62,
-        "volume": 315300.0,
-        "valueVND": 267645558.0,
-        "spreadTicks": 2.0,
-        "spreadPct": 2.3,
-        "valueSharePct": 1.02
+        "priceChangePct": 1.12,
+        "volume": 593300.0,
+        "valueVND": 517844106.0,
+        "spreadTicks": 1.0,
+        "spreadPct": 1.1,
+        "valueSharePct": 1.9
       },
       {
         "t": "CVRE2610",
         "u": "VRE",
         "traded": true,
-        "lastPrice": 460.0,
+        "lastPrice": 470.0,
         "refPrice": 560.0,
-        "priceChangePct": -17.86,
-        "volume": 78100.0,
-        "valueVND": 42370812.0,
-        "spreadTicks": 1.0,
-        "spreadPct": 2.2,
-        "valueSharePct": 0.16
+        "priceChangePct": -16.07,
+        "volume": 173600.0,
+        "valueVND": 87256568.0,
+        "spreadTicks": 11.0,
+        "spreadPct": 20.95,
+        "valueSharePct": 0.32
       },
       {
         "t": "CVRE2611",
@@ -6405,10 +6405,10 @@
         "lastPrice": 230.0,
         "refPrice": 240.0,
         "priceChangePct": -4.17,
-        "volume": 48600.0,
-        "valueVND": 11183832.0,
-        "spreadTicks": 1.0,
-        "spreadPct": 4.26,
+        "volume": 48900.0,
+        "valueVND": 11252868.0,
+        "spreadTicks": 12.0,
+        "spreadPct": 66.67,
         "valueSharePct": 0.04
       },
       {
@@ -6418,10 +6418,10 @@
         "lastPrice": 660.0,
         "refPrice": 740.0,
         "priceChangePct": -10.81,
-        "volume": 63800.0,
-        "valueVND": 44975810.0,
-        "spreadTicks": 1.0,
-        "spreadPct": 1.5,
+        "volume": 63900.0,
+        "valueVND": 45041832.0,
+        "spreadTicks": 10.0,
+        "spreadPct": 16.39,
         "valueSharePct": 0.17
       },
       {
@@ -6431,11 +6431,11 @@
         "lastPrice": 920.0,
         "refPrice": 1030.0,
         "priceChangePct": -10.68,
-        "volume": 79400.0,
-        "valueVND": 75423648.0,
-        "spreadTicks": 1.0,
-        "spreadPct": 1.08,
-        "valueSharePct": 0.29
+        "volume": 79500.0,
+        "valueVND": 75516255.0,
+        "spreadTicks": 12.0,
+        "spreadPct": 13.79,
+        "valueSharePct": 0.28
       },
       {
         "t": "CVRE2614",
@@ -6522,59 +6522,59 @@
       "underlying": "HDB",
       "warrants": 20,
       "traded": 17,
-      "valueVND": 3460468640.0,
-      "valueSharePct": 13.16,
-      "volume": 3120000.0,
+      "valueVND": 3476624964.0,
+      "valueSharePct": 12.76,
+      "volume": 3131700.0,
       "medianValueVND": 6129004.0,
       "medianSpreadPct": 2.41,
       "bestChangePct": 0.0,
-      "worstChangePct": -84.06
+      "worstChangePct": -16.67
     },
     {
       "underlying": "MWG",
       "warrants": 27,
       "traded": 22,
-      "valueVND": 2814454978.0,
-      "valueSharePct": 10.7,
-      "volume": 4296700.0,
-      "medianValueVND": 19604220.0,
+      "valueVND": 2860517402.0,
+      "valueSharePct": 10.49,
+      "volume": 4463000.0,
+      "medianValueVND": 27409104.0,
       "medianSpreadPct": 3.36,
       "bestChangePct": 100.0,
-      "worstChangePct": -1.49
+      "worstChangePct": -29.41
     },
     {
       "underlying": "VPB",
       "warrants": 40,
-      "traded": 33,
-      "valueVND": 2659850863.0,
-      "valueSharePct": 10.11,
-      "volume": 9290900.0,
-      "medianValueVND": 7754904.0,
+      "traded": 35,
+      "valueVND": 2774729602.0,
+      "valueSharePct": 10.18,
+      "volume": 9797900.0,
+      "medianValueVND": 8495095.0,
       "medianSpreadPct": 3.45,
-      "bestChangePct": 25.0,
+      "bestChangePct": 11.9,
       "worstChangePct": -41.3
     },
     {
       "underlying": "VIC",
       "warrants": 17,
       "traded": 17,
-      "valueVND": 2542315548.0,
-      "valueSharePct": 9.67,
-      "volume": 1745700.0,
+      "valueVND": 2559528125.0,
+      "valueSharePct": 9.39,
+      "volume": 1755500.0,
       "medianValueVND": 73084000.0,
-      "medianSpreadPct": 1.19,
-      "bestChangePct": -7.19,
-      "worstChangePct": -29.63
+      "medianSpreadPct": 1.08,
+      "bestChangePct": -6.07,
+      "worstChangePct": -37.78
     },
     {
       "underlying": "VNM",
       "warrants": 31,
       "traded": 29,
-      "valueVND": 1609847828.0,
-      "valueSharePct": 6.12,
-      "volume": 4610400.0,
+      "valueVND": 1656255641.0,
+      "valueSharePct": 6.08,
+      "volume": 4794300.0,
       "medianValueVND": 9763020.0,
-      "medianSpreadPct": 2.6,
+      "medianSpreadPct": 3.57,
       "bestChangePct": 133.33,
       "worstChangePct": -13.33
     },
@@ -6582,71 +6582,71 @@
       "underlying": "HPG",
       "warrants": 48,
       "traded": 44,
-      "valueVND": 1581530694.0,
-      "valueSharePct": 6.01,
-      "volume": 6701400.0,
-      "medianValueVND": 5335469.0,
+      "valueVND": 1602246007.0,
+      "valueSharePct": 5.88,
+      "volume": 7124800.0,
+      "medianValueVND": 5481905.0,
       "medianSpreadPct": 5.13,
-      "bestChangePct": 50.0,
-      "worstChangePct": -62.5
+      "bestChangePct": 14.29,
+      "worstChangePct": -75.0
     },
     {
       "underlying": "VHM",
       "warrants": 22,
-      "traded": 21,
-      "valueVND": 1548259727.0,
-      "valueSharePct": 5.89,
-      "volume": 2716300.0,
-      "medianValueVND": 16776072.0,
-      "medianSpreadPct": 3.45,
-      "bestChangePct": 0.85,
-      "worstChangePct": -50.0
+      "traded": 22,
+      "valueVND": 1583796160.0,
+      "valueSharePct": 5.81,
+      "volume": 2758300.0,
+      "medianValueVND": 16596936.0,
+      "medianSpreadPct": 3.32,
+      "bestChangePct": 0.0,
+      "worstChangePct": -33.33
     },
     {
       "underlying": "TCB",
       "warrants": 24,
       "traded": 21,
-      "valueVND": 1482503622.0,
-      "valueSharePct": 5.64,
-      "volume": 4661900.0,
-      "medianValueVND": 28500000.0,
+      "valueVND": 1558685735.0,
+      "valueSharePct": 5.72,
+      "volume": 4897900.0,
+      "medianValueVND": 56948214.0,
       "medianSpreadPct": 3.08,
-      "bestChangePct": 23.08,
-      "worstChangePct": -20.0
-    },
-    {
-      "underlying": "FPT",
-      "warrants": 42,
-      "traded": 39,
-      "valueVND": 1437842645.0,
-      "valueSharePct": 5.47,
-      "volume": 5619100.0,
-      "medianValueVND": 7176040.0,
-      "medianSpreadPct": 9.11,
-      "bestChangePct": 41.67,
-      "worstChangePct": -50.0
+      "bestChangePct": 15.52,
+      "worstChangePct": -38.46
     },
     {
       "underlying": "MBB",
       "warrants": 23,
-      "traded": 17,
-      "valueVND": 1428969792.0,
-      "valueSharePct": 5.43,
-      "volume": 2906400.0,
-      "medianValueVND": 16279169.0,
+      "traded": 18,
+      "valueVND": 1512395255.0,
+      "valueSharePct": 5.55,
+      "volume": 3163700.0,
+      "medianValueVND": 8936094.0,
       "medianSpreadPct": 8.21,
       "bestChangePct": 33.33,
       "worstChangePct": -25.0
     },
     {
+      "underlying": "FPT",
+      "warrants": 42,
+      "traded": 39,
+      "valueVND": 1448431829.0,
+      "valueSharePct": 5.31,
+      "volume": 5919600.0,
+      "medianValueVND": 7448891.0,
+      "medianSpreadPct": 9.11,
+      "bestChangePct": 23.53,
+      "worstChangePct": -60.0
+    },
+    {
       "underlying": "MSN",
       "warrants": 31,
       "traded": 28,
-      "valueVND": 1329969540.0,
+      "valueVND": 1378207727.0,
       "valueSharePct": 5.06,
-      "volume": 3127400.0,
+      "volume": 3264700.0,
       "medianValueVND": 12724792.0,
-      "medianSpreadPct": 2.51,
+      "medianSpreadPct": 2.63,
       "bestChangePct": 100.0,
       "worstChangePct": -12.5
     },
@@ -6654,11 +6654,11 @@
       "underlying": "VIB",
       "warrants": 17,
       "traded": 11,
-      "valueVND": 1227164826.0,
-      "valueSharePct": 4.67,
-      "volume": 2412800.0,
+      "valueVND": 1357662926.0,
+      "valueSharePct": 4.98,
+      "volume": 2702800.0,
       "medianValueVND": 132060390.0,
-      "medianSpreadPct": 3.41,
+      "medianSpreadPct": 3.64,
       "bestChangePct": 3.77,
       "worstChangePct": -16.67
     },
@@ -6666,44 +6666,44 @@
       "underlying": "STB",
       "warrants": 33,
       "traded": 25,
-      "valueVND": 1140485755.0,
-      "valueSharePct": 4.34,
-      "volume": 2165800.0,
+      "valueVND": 1145625462.0,
+      "valueSharePct": 4.2,
+      "volume": 2184600.0,
       "medianValueVND": 31633888.0,
       "medianSpreadPct": 2.03,
       "bestChangePct": 5.53,
       "worstChangePct": -89.47
     },
     {
-      "underlying": "ACB",
-      "warrants": 30,
-      "traded": 26,
-      "valueVND": 688191505.0,
-      "valueSharePct": 2.62,
-      "volume": 2378900.0,
-      "medianValueVND": 4675986.0,
-      "medianSpreadPct": 10.53,
-      "bestChangePct": 2.94,
-      "worstChangePct": -89.86
-    },
-    {
       "underlying": "VRE",
       "warrants": 17,
       "traded": 16,
-      "valueVND": 610015524.0,
-      "valueSharePct": 2.32,
-      "volume": 1247000.0,
+      "valueVND": 905877341.0,
+      "valueSharePct": 3.32,
+      "volume": 1626000.0,
       "medianValueVND": 18494944.0,
-      "medianSpreadPct": 2.27,
+      "medianSpreadPct": 3.33,
       "bestChangePct": 9.76,
       "worstChangePct": -25.0
+    },
+    {
+      "underlying": "ACB",
+      "warrants": 30,
+      "traded": 26,
+      "valueVND": 688529600.0,
+      "valueSharePct": 2.53,
+      "volume": 2390600.0,
+      "medianValueVND": 4683886.0,
+      "medianSpreadPct": 10.53,
+      "bestChangePct": 2.94,
+      "worstChangePct": -89.86
     }
   ],
   "spread": {
     "available": true,
-    "median": 3.33,
-    "p25": 1.86,
-    "p75": 10.68,
+    "median": 3.51,
+    "p25": 1.87,
+    "p75": 11.76,
     "p90": 40.0,
     "buckets": [
       {
@@ -6712,15 +6712,15 @@
       },
       {
         "label": "1–2%",
-        "count": 99
+        "count": 97
       },
       {
         "label": "2–5%",
-        "count": 157
+        "count": 148
       },
       {
         "label": ">5%",
-        "count": 179
+        "count": 190
       }
     ],
     "cheapestAmongTopValue": [
@@ -6806,7 +6806,7 @@
         "title": "Số mã không khớp lệnh trong phiên",
         "status": "ok",
         "severity": "info",
-        "amount": 61,
+        "amount": 57,
         "value": [
           "CACB2616",
           "CACB2630",
@@ -6838,7 +6838,7 @@
         "title": "Chênh lệch mua–bán ≤ 5%",
         "status": "warn",
         "severity": "warn",
-        "amount": 179,
+        "amount": 190,
         "value": [
           "CACB2515",
           "CACB2517",
