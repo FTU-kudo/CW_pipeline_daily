@@ -973,13 +973,13 @@ const valuationColumns = [
   ['ticker','Mã'], ['score','Điểm tổng'], ['underlying','Cơ sở'], ['iv','IV'], ['ivGroupMedian','IV nhóm'],
   ['ivResidualPct','Chênh lệch IV'], ['ivMinusHv','IV − HV'], ['delta','Delta'],
   ['moneyness','ITM/OTM'], ['strike','Strike'], ['underlyingPrice','S'],
-  ['underlyingSource','Nguồn S'], ['cwPrice','Giá CW'], ['daysToMaturity','Đáo hạn (ngày)'], ['premiumPct','Premium'],
+  ['cwPrice','Giá CW'], ['daysToMaturity','Đáo hạn (ngày)'], ['premiumPct','Premium'],
 ];
 const valCell = (r, key) => ({
   ticker: r.ticker, score: r.score, underlying: r.underlying, iv: r.iv, ivGroupMedian: r.ivGroupMedian,
   ivResidualPct: r.ivResidualPct, ivMinusHv: r.ivMinusHv, delta: r.delta,
   moneyness: r.moneyness, strike: r.strike, underlyingPrice: r.underlyingPrice,
-  underlyingSource: r.underlyingSource, cwPrice: r.cwPrice,
+  cwPrice: r.cwPrice,
   daysToMaturity: r.daysToMaturity, premiumPct: r.premiumPct,
 }[key]);
 function valuationScoreCell(score){
@@ -993,10 +993,6 @@ function valuationScoreCell(score){
 function valuationRow(r){
   const residual = Number(r.ivResidualPct);
   const ivhv = Number(r.ivMinusHv);
-  const source = r.underlyingSource || '—';
-  const date = source.match(/\((\d{4})-(\d{2})-(\d{2})\)/);
-  const sourceShort = date ? `${bi('Đóng cửa','Close')} · ${date[3]}/${date[2]}`
-    : /premium|đòn bẩy/i.test(source) ? bi('Suy từ terms','Terms-derived') : bi('Nguồn S','S source');
   const moneyClass = r.moneyness === 'ITM' ? 'money-itm' : r.moneyness === 'ATM' ? 'money-atm' : r.moneyness === 'OTM' ? 'money-otm' : 'money-unknown';
   const days = Number(r.daysToMaturity);
   return `<tr>
@@ -1008,7 +1004,6 @@ function valuationRow(r){
     <td class="num"><span class="value-signal ${ivhv < 0 ? 'positive' : ivhv > 0 ? 'negative' : ''}">${r.ivMinusHv == null ? '—' : `${ivhv > 0 ? '+' : ''}${num(ivhv,1)}`}</span></td>
     <td class="num">${num(r.delta,3)}</td><td><span class="mtag ${moneyClass}">${esc(r.moneyness || '—')}</span></td>
     <td class="num">${fmtVnd(r.strike)}</td><td class="num">${fmtVnd(r.underlyingPrice)}</td>
-    <td><span class="source-pill" title="${escAttr(tx(source))}">${esc(sourceShort)}</span></td>
     <td class="num">${fmtVnd(r.cwPrice)}</td><td class="num ${days < 14 ? 'maturity-critical' : days < 30 ? 'maturity-warn' : ''}">${num(r.daysToMaturity,0)}</td>
     <td class="num">${fmtPct(r.premiumPct,1)}</td>
   </tr>`;
@@ -1078,7 +1073,7 @@ function updateValuationTableResults(){
   const result = host.querySelector('#valuation-result-number');
   if (result) result.textContent = num(filtered.length);
   const body = host.querySelector('#valuation-table-body');
-  if (body) body.innerHTML = pageRows.map(valuationRow).join('') || `<tr><td colspan="15" class="empty-cell">${bi('Không tìm thấy mã phù hợp.','No matching warrants.')}</td></tr>`;
+  if (body) body.innerHTML = pageRows.map(valuationRow).join('') || `<tr><td colspan="14" class="empty-cell">${bi('Không tìm thấy mã phù hợp.','No matching warrants.')}</td></tr>`;
   const pagination = host.querySelector('#valuation-pagination');
   if (pagination) pagination.outerHTML = valuationPaginationHtml(filtered,pages,start);
   const reset = host.querySelector('#valuation-reset-button');
@@ -1107,7 +1102,7 @@ function renderValuationTable(rows){
     <button type="button" class="valuation-advanced-toggle${state.filtersExpanded ? ' expanded' : ''}" data-val-advanced-toggle aria-expanded="${state.filtersExpanded}">${bi('Bộ lọc nâng cao','Advanced filters')} <span id="valuation-advanced-count" class="advanced-count">${advancedCount}</span><span aria-hidden="true">${state.filtersExpanded ? '▴' : '▾'}</span></button></div>
     <div class="valuation-toolbar-actions"><span class="quant-result-count" role="status" aria-live="polite"><b id="valuation-result-number">${num(filtered.length)}</b> ${bi('mã phù hợp','matching warrants')}</span><button type="button" id="valuation-reset-button" class="valuation-filter-clear" data-val-filter-reset${hasActiveFilters ? '' : ' disabled'}>${bi('Đặt lại','Reset')}</button></div></div>
     ${valuationFilterChips(state)}${valuationFilterPanel(state)}
-    <div class="table-wrap quant-table-wrap"><table class="quant-table"><thead><tr>${valuationColumns.map(([key,label]) => `<th class="${['ticker','underlying','moneyness','underlyingSource'].includes(key)?'text-head':'num'}"><button type="button" data-val-sort="${key}" class="sort-head">${key === 'score' ? bi('Điểm tổng','Total score') : esc(tx(label))}<span>${state.sort===key?(state.dir==='asc'?' ↑':' ↓'):'↕'}</span></button></th>`).join('')}</tr></thead><tbody id="valuation-table-body">${pageRows.map(valuationRow).join('') || `<tr><td colspan="15" class="empty-cell">${bi('Không tìm thấy mã phù hợp.','No matching warrants.')}</td></tr>`}</tbody></table></div>
+    <div class="table-wrap quant-table-wrap"><table class="quant-table"><thead><tr>${valuationColumns.map(([key,label]) => `<th class="${['ticker','underlying','moneyness'].includes(key)?'text-head':'num'}"><button type="button" data-val-sort="${key}" class="sort-head">${key === 'score' ? bi('Điểm tổng','Total score') : key === 'underlyingPrice' ? bi('S (giá cổ phiếu cơ sở)','S (underlying stock price)') : esc(tx(label))}<span>${state.sort===key?(state.dir==='asc'?' ↑':' ↓'):'↕'}</span></button></th>`).join('')}</tr></thead><tbody id="valuation-table-body">${pageRows.map(valuationRow).join('') || `<tr><td colspan="14" class="empty-cell">${bi('Không tìm thấy mã phù hợp.','No matching warrants.')}</td></tr>`}</tbody></table></div>
     ${valuationPaginationHtml(filtered,pages,start)}`;
 }
 

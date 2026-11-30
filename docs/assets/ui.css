@@ -1202,20 +1202,19 @@ html[data-theme="dark"] .legend-pill.flat { color: #fbbf24; }
 .valuation-range-inputs input::placeholder { color: var(--muted); opacity: .85; }
 .valuation-range-inputs input:focus, .valuation-underlying-control select:focus, .quant-search:focus-within { outline: 2px solid color-mix(in srgb, var(--accent) 30%, transparent); outline-offset: 1px; border-color: var(--accent); }
 .quant-table-wrap { max-height: min(68vh, 760px); border-radius: 12px; }
-.quant-table { min-width: 1530px; }
+.quant-table { min-width: 1430px; }
 .quant-table th, .quant-table td { padding: 9px 10px; }
 .quant-table th { top: 0; }
 .quant-table th:first-child, .quant-table td:first-child { left: 0; }
 .quant-table td:first-child { z-index: 1; box-shadow: 1px 0 var(--line-soft); }
 .quant-table td.ticker-cell { text-align: left; }
-.quant-table td:nth-child(3), .quant-table td:nth-child(9), .quant-table td:nth-child(12) { text-align: left; }
+.quant-table td:nth-child(3), .quant-table td:nth-child(9) { text-align: left; }
 .quant-table td.score-column { text-align: center; }
 .quant-table .text-head { text-align: left; }
 .sort-head { display: inline-flex; align-items: center; gap: 5px; padding: 0; border: 0; background: transparent; color: inherit; font: inherit; cursor: pointer; white-space: nowrap; }
 .sort-head:hover { color: var(--accent); }
 .sort-head span { color: var(--muted); font-size: 12px; }
-.underlying-pill, .source-pill { display: inline-block; max-width: 140px; overflow: hidden; text-overflow: ellipsis; vertical-align: middle; padding: 3px 7px; border-radius: 999px; background: var(--panel-2); color: var(--muted); font-size: 12px; }
-.source-pill { max-width: 105px; color: var(--accent); background: var(--accent-soft); cursor: help; }
+.underlying-pill { display: inline-block; max-width: 140px; overflow: hidden; text-overflow: ellipsis; vertical-align: middle; padding: 3px 7px; border-radius: 999px; background: var(--panel-2); color: var(--muted); font-size: 12px; }
 .value-signal { font-variant-numeric: tabular-nums; font-weight: 650; }
 .value-signal.positive { color: var(--up-text); }.value-signal.negative { color: var(--down-text); }
 .maturity-warn { color: #b45309 !important; font-weight: 700; }.maturity-critical { color: var(--down-text) !important; font-weight: 800; }
