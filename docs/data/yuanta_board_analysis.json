@@ -5,7 +5,7 @@
     "name": "Yuanta YS Radar — price board",
     "endpoint": "https://ysradar.yuanta.com.vn/api/v3/market_data/price_board/stock/list_stock_info?stock_type=EW",
     "stockType": "EW",
-    "fetchedAt": "2026-12-07T09:00:55+00:00",
+    "fetchedAt": "2026-12-07T23:57:49+00:00",
     "rowsInSnapshot": 478
   },
   "units": {
